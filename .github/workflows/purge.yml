@@ -1,0 +1,14 @@
+name: Purge jsDelivr
+on:
+  push:
+    branches: [main]
+    paths: ['*.json']
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for f in *.json; do
+            curl -s "https://purge.jsdelivr.net/gh/rupllex/assets-2@main/$f"
+          done
