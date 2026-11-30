@@ -4,7 +4,7 @@
     "cat": "electronics",
     "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
     "short_title": "Quiet enough for the metro, light enough for a full workday.",
-    "price": 44990,
+    "price": 4499,
     "mrp": 7999,
     "offer": "44% off",
     "rating": 4.6,
@@ -25,7 +25,7 @@
         "name": "Amazon",
         "price": 4499,
         "url": "https://www.amazon.in/xxx",
-        "best": false
+        "best": true
       },
       {
         "code": "F",
@@ -95,7 +95,7 @@
         "name": "Zepto",
         "price": 299,
         "url": "https://www.zepto.com/xxx",
-        "best": true
+        "best": false
       },
       {
         "code": "B",
