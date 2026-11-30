@@ -24,14 +24,154 @@
         "code": "A",
         "name": "Amazon",
         "price": 4499,
-        "url": "https://amzn.to/xxx",
-        "best": true
+        "url": "https://www.amazon.in/xxx",
+        "best": false
       },
       {
         "code": "F",
         "name": "Flipkart",
         "price": 4649,
-        "url": "https://fkrt.it/xxx",
+        "url": "https://www.flipkart.com/xxx",
+        "best": false
+      },
+      {
+        "code": "M",
+        "name": "Meesho",
+        "price": 1299,
+        "url": "https://www.meesho.com/xxx",
+        "best": false
+      },
+      {
+        "code": "M",
+        "name": "Myntra",
+        "price": 1899,
+        "url": "https://www.myntra.com/xxx",
+        "best": false
+      },
+      {
+        "code": "J",
+        "name": "JioMart",
+        "price": 799,
+        "url": "https://www.jiomart.com/xxx",
+        "best": false
+      },
+      {
+        "code": "A",
+        "name": "Ajio",
+        "price": 1599,
+        "url": "https://www.ajio.com/xxx",
+        "best": false
+      },
+      {
+        "code": "B",
+        "name": "Blinkit",
+        "price": 349,
+        "url": "https://blinkit.com/xxx",
+        "best": false
+      },
+      {
+        "code": "N",
+        "name": "Nykaa",
+        "price": 649,
+        "url": "https://www.nykaa.com/xxx",
+        "best": false
+      },
+      {
+        "code": "T",
+        "name": "Tata CLiQ",
+        "price": 2199,
+        "url": "https://www.tatacliq.com/xxx",
+        "best": false
+      },
+      {
+        "code": "F",
+        "name": "FirstCry",
+        "price": 899,
+        "url": "https://www.firstcry.com/xxx",
+        "best": false
+      },
+      {
+        "code": "Z",
+        "name": "Zepto",
+        "price": 299,
+        "url": "https://www.zepto.com/xxx",
+        "best": true
+      },
+      {
+        "code": "B",
+        "name": "BigBasket",
+        "price": 549,
+        "url": "https://www.bigbasket.com/xxx",
+        "best": false
+      },
+      {
+        "code": "S",
+        "name": "Swiggy Instamart",
+        "price": 399,
+        "url": "https://www.swiggy.com/xxx",
+        "best": false
+      },
+      {
+        "code": "C",
+        "name": "Croma",
+        "price": 3499,
+        "url": "https://www.croma.com/xxx",
+        "best": false
+      },
+      {
+        "code": "R",
+        "name": "Reliance Digital",
+        "price": 3899,
+        "url": "https://www.reliancedigital.in/xxx",
+        "best": false
+      },
+      {
+        "code": "S",
+        "name": "Snapdeal",
+        "price": 999,
+        "url": "https://www.snapdeal.com/xxx",
+        "best": false
+      },
+      {
+        "code": "S",
+        "name": "Shopsy",
+        "price": 599,
+        "url": "https://www.shopsy.in/xxx",
+        "best": false
+      },
+      {
+        "code": "P",
+        "name": "Pepperfry",
+        "price": 5499,
+        "url": "https://www.pepperfry.com/xxx",
+        "best": false
+      },
+      {
+        "code": "H",
+        "name": "HealthKart",
+        "price": 1199,
+        "url": "https://www.healthkart.com/xxx",
+        "best": false
+      },
+      {
+        "code": "T",
+        "name": "Tira Beauty",
+        "price": 1499,
+        "url": "https://www.tirabeauty.com/xxx",
+        "best": false
+      },
+      {
+        "code": "T",
+        "name": "Tata Neu",
+        "price": 2499,
+        "url": "https://www.tataneu.com/xxx",
+        "best": false
+      },
+      {
+        "code": "I",
+        "name": "IndiaMART",
+        "price": 1999,
+        "url": "https://www.indiamart.com/xxx",
         "best": false
       }
     ],
@@ -112,14 +252,7 @@
         "a": "Yes, 3.5mm cable included."
       }
     ],
-    "related": [
-      {
-        "id": 2,
-        "title": "Nike Air Max Running Shoes",
-        "meta": "Fashion",
-        "price": 5999
-      }
-    ],
+    "related": [],
     "ai_answers": {
       "ChatGPT": "",
       "Gemini": "",
