@@ -1,0 +1,17 @@
+{
+  "filters": [
+    { "key": "platform", "label": "Store", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "price", "label": "Price", "options": [
+      { "label": "Under ₹1000", "max": 1000 },
+      { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 },
+      { "label": "₹3000+", "min": 3000 }
+    ]},
+    { "key": "rating", "label": "Rating", "options": [ { "label": "4★ & above", "min": 4 } ] },
+    { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "Aeron"] }
+  ],
+  "subs": {
+    "earbuds-tws": [
+      { "key": "battery", "label": "Battery", "options": ["30 hr", "60 hr"] }
+    ]
+  }
+}
