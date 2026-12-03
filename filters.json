@@ -1,4 +1,5 @@
-{
+{ "electronics": 
+  {
   "filters": [
     { "key": "platform", "label": "Store", "options": ["Amazon", "Flipkart", "Croma"] },
     { "key": "price", "label": "Price", "options": [
@@ -15,4 +16,4 @@
     ]
   }
 }
-
+  } 
