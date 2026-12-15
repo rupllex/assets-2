@@ -1208,4 +1208,844 @@
       { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
     ]
   }
+  ,
+  "appliances": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹10000", "max": 10000 }, { "label": "₹10000 - ₹25000", "min": 10000, "max": 25000 }, { "label": "₹25000 - ₹50000", "min": 25000, "max": 50000 }, { "label": "Above ₹50000", "min": 50000 }] },
+    { "key": "type", "label": "Type", "options": ["TVs", "Refrigerators", "Washing Machines", "Microwaves", "ACs", "Fans", "Cleaning"] },
+    { "key": "brand", "label": "Brand", "options": ["Samsung", "LG", "Whirlpool", "Havells"] },
+    { "key": "energy", "label": "Energy Rating", "options": ["3 Star", "4 Star", "5 Star"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "tvs": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹15000", "max": 15000 }, { "label": "₹15000 - ₹30000", "min": 15000, "max": 30000 }, { "label": "₹30000 - ₹60000", "min": 30000, "max": 60000 }, { "label": "Above ₹60000", "min": 60000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Samsung", "LG", "Sony", "Mi", "TCL"] },
+    { "key": "size", "label": "Screen Size", "options": ["32 inch", "40 - 43 inch", "50 - 55 inch", "65 inch+"] },
+    { "key": "resolution", "label": "Resolution", "options": ["HD Ready", "Full HD", "4K Ultra HD", "8K"] },
+    { "key": "type", "label": "Type", "options": ["Smart TV", "Android TV", "Google TV", "LED", "QLED", "OLED"] },
+    { "key": "refresh", "label": "Refresh Rate", "options": ["60 Hz", "120 Hz"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "refrigerators": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹15000", "max": 15000 }, { "label": "₹15000 - ₹25000", "min": 15000, "max": 25000 }, { "label": "₹25000 - ₹50000", "min": 25000, "max": 50000 }, { "label": "Above ₹50000", "min": 50000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Samsung", "LG", "Whirlpool", "Godrej"] },
+    { "key": "type", "label": "Type", "options": ["Single Door", "Double Door", "Side by Side", "French Door"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 200 L", "200 - 300 L", "300 - 500 L", "500 L+"] },
+    { "key": "energy", "label": "Energy Rating", "options": ["2 Star", "3 Star", "4 Star", "5 Star"] },
+    { "key": "inverter", "label": "Compressor", "options": ["Inverter", "Non-Inverter"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "washing-machines": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹12000", "max": 12000 }, { "label": "₹12000 - ₹20000", "min": 12000, "max": 20000 }, { "label": "₹20000 - ₹35000", "min": 20000, "max": 35000 }, { "label": "Above ₹35000", "min": 35000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Samsung", "LG", "Whirlpool", "IFB", "Bosch"] },
+    { "key": "type", "label": "Type", "options": ["Front Load", "Top Load", "Semi Automatic"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 6 kg", "6.5 - 7 kg", "7.5 - 9 kg", "9 kg+"] },
+    { "key": "energy", "label": "Energy Rating", "options": ["3 Star", "4 Star", "5 Star"] },
+    { "key": "inverter", "label": "Motor", "options": ["Inverter", "Non-Inverter"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "microwaves": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹6000", "max": 6000 }, { "label": "₹6000 - ₹10000", "min": 6000, "max": 10000 }, { "label": "₹10000 - ₹15000", "min": 10000, "max": 15000 }, { "label": "Above ₹15000", "min": 15000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Samsung", "LG", "IFB", "Whirlpool"] },
+    { "key": "type", "label": "Type", "options": ["Solo", "Grill", "Convection"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 20 L", "20 - 25 L", "25 - 30 L", "30 L+"] },
+    { "key": "control", "label": "Control", "options": ["Touch Panel", "Knob"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "acs": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹30000", "max": 30000 }, { "label": "₹30000 - ₹40000", "min": 30000, "max": 40000 }, { "label": "₹40000 - ₹55000", "min": 40000, "max": 55000 }, { "label": "Above ₹55000", "min": 55000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Voltas", "LG", "Daikin", "Samsung", "Hitachi"] },
+    { "key": "type", "label": "Type", "options": ["Split AC", "Window AC", "Portable AC"] },
+    { "key": "capacity", "label": "Capacity", "options": ["0.8 - 1 Ton", "1.5 Ton", "2 Ton"] },
+    { "key": "energy", "label": "Energy Rating", "options": ["3 Star", "4 Star", "5 Star"] },
+    { "key": "inverter", "label": "Compressor", "options": ["Inverter", "Non-Inverter"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "fans": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1500", "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "₹3000 - ₹5000", "min": 3000, "max": 5000 }, { "label": "Above ₹5000", "min": 5000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Havells", "Usha", "Orient", "Crompton", "Atomberg"] },
+    { "key": "type", "label": "Type", "options": ["Ceiling Fan", "Table Fan", "Pedestal Fan", "Wall Fan", "Exhaust Fan", "BLDC Fan"] },
+    { "key": "sweep", "label": "Sweep Size", "options": ["400 mm", "600 mm", "900 mm", "1200 mm"] },
+    { "key": "remote", "label": "Remote", "options": ["With Remote", "Without Remote"] },
+    { "key": "color", "label": "Color", "options": ["White", "Brown", "Black", "Ivory"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "cleaning": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹3000", "max": 3000 }, { "label": "₹3000 - ₹8000", "min": 3000, "max": 8000 }, { "label": "₹8000 - ₹20000", "min": 8000, "max": 20000 }, { "label": "Above ₹20000", "min": 20000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Eureka Forbes", "Philips", "Dyson", "Mi"] },
+    { "key": "type", "label": "Type", "options": ["Vacuum Cleaner", "Robot Vacuum", "Mop", "Water Purifier", "Air Purifier"] },
+    { "key": "power", "label": "Power Source", "options": ["Corded", "Cordless", "Battery"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 1 L", "1 - 3 L", "3 L+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "home-and-kitchen": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1500", "min": 500, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "type", "label": "Type", "options": ["Cookware", "Kitchen Storage", "Dinnerware", "Utility Appliances", "Home Decor"] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Pigeon", "Milton", "Cello"] },
+    { "key": "material", "label": "Material", "options": ["Stainless Steel", "Glass", "Plastic", "Aluminium", "Cotton"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Silver", "White", "Blue", "Red"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "cookware": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Pigeon", "Hawkins", "Vinod"] },
+    { "key": "type", "label": "Type", "options": ["Kadai", "Frying Pan", "Tawa", "Pressure Cooker", "Cookware Set", "Saucepan"] },
+    { "key": "material", "label": "Material", "options": ["Non-Stick", "Stainless Steel", "Aluminium", "Cast Iron", "Hard Anodised"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 2 L", "2 - 5 L", "5 L+"] },
+    { "key": "induction", "label": "Induction Base", "options": ["Induction Compatible", "Gas Only"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "kitchen-storage": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Milton", "Cello", "Tupperware", "Signoraware"] },
+    { "key": "type", "label": "Type", "options": ["Containers", "Lunch Box", "Water Bottle", "Spice Rack", "Jars", "Bread Box"] },
+    { "key": "material", "label": "Material", "options": ["Plastic", "Stainless Steel", "Glass", "Ceramic"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 500 ml", "500 ml - 1 L", "1 - 2 L", "2 L+"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 3 - 6", "Pack of 7+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "dinnerware": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1200", "min": 500, "max": 1200 }, { "label": "₹1200 - ₹3000", "min": 1200, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Borosil", "Cello", "Larah", "Corelle"] },
+    { "key": "type", "label": "Type", "options": ["Dinner Set", "Plates", "Bowls", "Cups & Mugs", "Cutlery Set", "Glasses"] },
+    { "key": "material", "label": "Material", "options": ["Ceramic", "Glass", "Melamine", "Stainless Steel", "Bone China"] },
+    { "key": "pieces", "label": "Pieces", "options": ["Up to 6", "7 - 20", "21 - 40", "40+"] },
+    { "key": "microwave", "label": "Microwave Safe", "options": ["Yes", "No"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "utility-appliances": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1000", "max": 1000 }, { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 }, { "label": "₹3000 - ₹6000", "min": 3000, "max": 6000 }, { "label": "Above ₹6000", "min": 6000 }] },
+    { "key": "type", "label": "Type", "options": ["Mixer Grinder", "Juicer", "Induction Cooktop", "Electric Kettle", "Air Fryer", "Sandwich & Grill Maker"] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Philips", "Bajaj", "Pigeon", "Havells"] },
+    { "key": "power", "label": "Power", "options": ["Up to 500 W", "500 - 1000 W", "1000 - 2000 W", "2000 W+"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Silver", "White", "Red"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "mixer-grinders": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹2000", "max": 2000 }, { "label": "₹2000 - ₹3500", "min": 2000, "max": 3500 }, { "label": "₹3500 - ₹6000", "min": 3500, "max": 6000 }, { "label": "Above ₹6000", "min": 6000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Philips", "Bajaj", "Preethi", "Butterfly"] },
+    { "key": "power", "label": "Power", "options": ["Up to 500 W", "500 - 750 W", "750 - 1000 W", "1000 W+"] },
+    { "key": "jars", "label": "Number of Jars", "options": ["2 Jars", "3 Jars", "4 Jars"] },
+    { "key": "type", "label": "Type", "options": ["Mixer Grinder", "Wet Grinder", "Food Processor", "Hand Blender"] },
+    { "key": "warranty", "label": "Motor Warranty", "options": ["1 Year", "2 Years", "5 Years"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "juicers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1500", "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "₹3000 - ₹6000", "min": 3000, "max": 6000 }, { "label": "Above ₹6000", "min": 6000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Bajaj", "Prestige", "Borosil"] },
+    { "key": "type", "label": "Type", "options": ["Centrifugal", "Cold Press", "Citrus Juicer", "Portable Blender"] },
+    { "key": "power", "label": "Power", "options": ["Up to 300 W", "300 - 600 W", "600 W+"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 500 ml", "500 ml - 1 L", "1 L+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "induction-cooktops": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1500", "max": 1500 }, { "label": "₹1500 - ₹2500", "min": 1500, "max": 2500 }, { "label": "₹2500 - ₹4000", "min": 2500, "max": 4000 }, { "label": "Above ₹4000", "min": 4000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Philips", "Pigeon", "Bajaj"] },
+    { "key": "power", "label": "Power", "options": ["Up to 1200 W", "1200 - 1600 W", "1600 - 2000 W", "2000 W+"] },
+    { "key": "control", "label": "Control", "options": ["Touch Panel", "Push Button", "Knob"] },
+    { "key": "presets", "label": "Preset Menus", "options": ["Up to 5", "6 - 10", "10+"] },
+    { "key": "burners", "label": "Burners", "options": ["Single", "Double"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "electric-kettles": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹600", "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Philips", "Pigeon", "Borosil", "Bajaj"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 1 L", "1 - 1.5 L", "1.5 - 2 L", "2 L+"] },
+    { "key": "material", "label": "Material", "options": ["Stainless Steel", "Glass", "Plastic"] },
+    { "key": "power", "label": "Power", "options": ["Up to 1200 W", "1200 - 1500 W", "1500 W+"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Silver", "White", "Red"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "air-fryers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹3000", "max": 3000 }, { "label": "₹3000 - ₹5000", "min": 3000, "max": 5000 }, { "label": "₹5000 - ₹8000", "min": 5000, "max": 8000 }, { "label": "Above ₹8000", "min": 8000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Prestige", "Pigeon", "Inalsa", "Havells"] },
+    { "key": "capacity", "label": "Capacity", "options": ["Up to 3 L", "3 - 4.5 L", "4.5 - 6 L", "6 L+"] },
+    { "key": "power", "label": "Power", "options": ["Up to 1300 W", "1300 - 1600 W", "1600 W+"] },
+    { "key": "control", "label": "Control", "options": ["Digital Touch", "Manual Knob"] },
+    { "key": "type", "label": "Type", "options": ["Basket", "Oven Style", "Dual Zone"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "sandwich-and-grill-makers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Prestige", "Philips", "Bajaj", "Havells"] },
+    { "key": "type", "label": "Type", "options": ["Sandwich Maker", "Grill Maker", "Toaster", "Waffle Maker"] },
+    { "key": "slices", "label": "Slices", "options": ["2 Slice", "4 Slice"] },
+    { "key": "power", "label": "Power", "options": ["Up to 700 W", "700 - 1000 W", "1000 W+"] },
+    { "key": "plate", "label": "Plate Coating", "options": ["Non-Stick", "Fixed Plate", "Detachable Plate"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "home-decor": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "type", "label": "Type", "options": ["Bedsheets & Blankets", "Wall Decor & Clocks", "Storage Organizers", "Curtains"] },
+    { "key": "brand", "label": "Brand", "options": ["Raymond Home", "Bombay Dyeing", "Story@Home"] },
+    { "key": "material", "label": "Material", "options": ["Cotton", "Polyester", "Wood", "Metal", "Fabric"] },
+    { "key": "color", "label": "Color", "options": ["Blue", "White", "Grey", "Brown", "Multicolor"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "bedsheets-and-blankets": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "type", "label": "Type", "options": ["Bedsheet", "Blanket", "Comforter", "Dohar", "Quilt", "Pillow Covers"] },
+    { "key": "brand", "label": "Brand", "options": ["Bombay Dyeing", "Raymond Home", "Story@Home", "Spaces"] },
+    { "key": "size", "label": "Bed Size", "options": ["Single", "Double", "Queen", "King"] },
+    { "key": "material", "label": "Material", "options": ["Cotton", "Microfiber", "Polycotton", "Fleece", "Wool"] },
+    { "key": "pattern", "label": "Pattern", "options": ["Printed", "Solid", "Floral", "Geometric"] },
+    { "key": "color", "label": "Color", "options": ["Blue", "White", "Grey", "Pink", "Multicolor"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "wall-decor-and-clocks": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "type", "label": "Type", "options": ["Wall Clock", "Wall Art", "Wall Shelf", "Mirror", "Wall Stickers", "Photo Frames"] },
+    { "key": "brand", "label": "Brand", "options": ["Ajanta", "Seiko", "Home Centre"] },
+    { "key": "material", "label": "Material", "options": ["Wood", "Metal", "Glass", "Acrylic", "Canvas"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Brown", "Gold", "White", "Multicolor"] },
+    { "key": "shape", "label": "Shape", "options": ["Round", "Square", "Rectangle", "Abstract"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "storage-organizers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "type", "label": "Type", "options": ["Storage Box", "Shoe Rack", "Wardrobe Organizer", "Basket", "Hanger", "Drawer Organizer"] },
+    { "key": "brand", "label": "Brand", "options": ["Nilkamal", "Cello", "Kuber Industries"] },
+    { "key": "material", "label": "Material", "options": ["Plastic", "Fabric", "Metal", "Wood", "Bamboo"] },
+    { "key": "color", "label": "Color", "options": ["Black", "White", "Grey", "Brown", "Multicolor"] },
+    { "key": "foldable", "label": "Foldable", "options": ["Foldable", "Non-Foldable"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "curtains": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹400", "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Story@Home", "Cortina", "Home Centre"] },
+    { "key": "type", "label": "Type", "options": ["Door Curtain", "Window Curtain", "Long Door", "Blackout", "Sheer"] },
+    { "key": "size", "label": "Length", "options": ["5 ft (Window)", "7 ft (Door)", "9 ft (Long Door)"] },
+    { "key": "material", "label": "Material", "options": ["Polyester", "Cotton", "Velvet", "Linen", "Net"] },
+    { "key": "pattern", "label": "Pattern", "options": ["Solid", "Printed", "Floral", "Geometric"] },
+    { "key": "color", "label": "Color", "options": ["Blue", "White", "Grey", "Brown", "Green", "Maroon"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2", "Pack of 3+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "beauty-and-personal-care": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+    { "key": "type", "label": "Type", "options": ["Skincare", "Haircare", "Makeup", "Grooming Appliances", "Bath & Body", "Fragrances"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Nivea", "Mamaearth", "Maybelline"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "skincare": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+    { "key": "type", "label": "Type", "options": ["Face Wash", "Moisturizer", "Serum", "Sunscreen", "Face Mask", "Toner"] },
+    { "key": "brand", "label": "Brand", "options": ["Cetaphil", "Mamaearth", "Minimalist", "Neutrogena"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "Sensitive", "All Skin Types"] },
+    { "key": "concern", "label": "Concern", "options": ["Acne", "Dark Spots", "Anti-Ageing", "Dullness", "Tan Removal"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "face-washes": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "₹300 - ₹500", "min": 300, "max": 500 }, { "label": "Above ₹500", "min": 500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Himalaya", "Garnier", "Cetaphil", "Mamaearth"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "Sensitive", "All Skin Types"] },
+    { "key": "concern", "label": "Concern", "options": ["Acne", "Oil Control", "Brightening", "Deep Cleansing"] },
+    { "key": "form", "label": "Form", "options": ["Gel", "Foam", "Cream", "Scrub"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 - 200 ml", "200 ml+"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "moisturizers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+    { "key": "brand", "label": "Brand", "options": ["Nivea", "Cetaphil", "Vaseline", "Mamaearth"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "Sensitive", "All Skin Types"] },
+    { "key": "form", "label": "Form", "options": ["Cream", "Lotion", "Gel", "Butter"] },
+    { "key": "spf", "label": "SPF", "options": ["With SPF", "Without SPF"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 - 250 ml", "250 ml+"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "serums": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Minimalist", "Mamaearth", "The Ordinary", "Plum"] },
+    { "key": "type", "label": "Type", "options": ["Vitamin C", "Niacinamide", "Hyaluronic Acid", "Retinol", "Salicylic Acid"] },
+    { "key": "concern", "label": "Concern", "options": ["Dark Spots", "Acne", "Hydration", "Anti-Ageing", "Brightening"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "All Skin Types"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 15 ml", "15 - 30 ml", "30 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "sunscreens": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹250", "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "₹500 - ₹800", "min": 500, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Neutrogena", "Minimalist", "Aqualogica"] },
+    { "key": "spf", "label": "SPF", "options": ["SPF 30", "SPF 40 - 50", "SPF 50+"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "Sensitive", "All Skin Types"] },
+    { "key": "form", "label": "Form", "options": ["Gel", "Lotion", "Cream", "Spray", "Stick"] },
+    { "key": "finish", "label": "Finish", "options": ["Matte", "Dewy", "No White Cast"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "haircare": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+    { "key": "type", "label": "Type", "options": ["Shampoo", "Conditioner", "Hair Oil", "Hair Mask", "Hair Serum", "Styling Products"] },
+    { "key": "brand", "label": "Brand", "options": ["Dove", "L'Oreal", "Mamaearth", "Indulekha"] },
+    { "key": "hair", "label": "Hair Type", "options": ["Dry", "Oily", "Normal", "Curly", "Damaged"] },
+    { "key": "concern", "label": "Concern", "options": ["Hairfall", "Dandruff", "Frizz", "Hair Growth", "Damage Repair"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "shampoos-and-conditioners": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "Above ₹600", "min": 600 }] },
+    { "key": "brand", "label": "Brand", "options": ["Dove", "L'Oreal", "Head & Shoulders", "Pantene", "Tresemme"] },
+    { "key": "type", "label": "Type", "options": ["Shampoo", "Conditioner", "2-in-1", "Shampoo + Conditioner Combo"] },
+    { "key": "hair", "label": "Hair Type", "options": ["Dry", "Oily", "Normal", "Curly", "Damaged"] },
+    { "key": "concern", "label": "Concern", "options": ["Hairfall", "Dandruff", "Frizz", "Colour Protect", "Smoothening"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 ml", "100 - 250 ml", "250 - 500 ml", "500 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "hair-oils": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹100", "max": 100 }, { "label": "₹100 - ₹250", "min": 100, "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "Above ₹500", "min": 500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Parachute", "Bajaj", "Indulekha", "Mamaearth", "Dabur"] },
+    { "key": "type", "label": "Type", "options": ["Coconut Oil", "Almond Oil", "Onion Oil", "Amla Oil", "Argan Oil", "Castor Oil"] },
+    { "key": "concern", "label": "Concern", "options": ["Hairfall", "Hair Growth", "Dandruff", "Dry Scalp", "Greying"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 ml", "100 - 250 ml", "250 - 500 ml", "500 ml+"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "hair-masks": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹250", "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "₹500 - ₹900", "min": 500, "max": 900 }, { "label": "Above ₹900", "min": 900 }] },
+    { "key": "brand", "label": "Brand", "options": ["L'Oreal", "Mamaearth", "Streax", "WOW"] },
+    { "key": "hair", "label": "Hair Type", "options": ["Dry", "Damaged", "Curly", "Coloured", "All Hair Types"] },
+    { "key": "concern", "label": "Concern", "options": ["Frizz", "Damage Repair", "Hydration", "Hairfall", "Shine"] },
+    { "key": "ingredient", "label": "Key Ingredient", "options": ["Keratin", "Argan Oil", "Onion", "Aloe Vera", "Avocado"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 g", "100 - 250 g", "250 g+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "styling-products": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+    { "key": "brand", "label": "Brand", "options": ["Park Avenue", "Set Wet", "Gatsby", "L'Oreal"] },
+    { "key": "type", "label": "Type", "options": ["Hair Gel", "Hair Wax", "Hair Spray", "Hair Cream", "Hair Colour", "Pomade"] },
+    { "key": "hold", "label": "Hold", "options": ["Light", "Medium", "Strong"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Unisex"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 g", "100 - 250 g", "250 g+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "makeup": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+    { "key": "type", "label": "Type", "options": ["Face", "Eyes", "Lips", "Nails", "Makeup Kits", "Brushes & Tools"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Maybelline", "Sugar", "Nykaa"] },
+    { "key": "shade", "label": "Shade", "options": ["Fair", "Medium", "Dark", "Nude", "Red", "Pink"] },
+    { "key": "finish", "label": "Finish", "options": ["Matte", "Glossy", "Satin", "Shimmer"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "face": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹250", "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "₹500 - ₹900", "min": 500, "max": 900 }, { "label": "Above ₹900", "min": 900 }] },
+    { "key": "type", "label": "Type", "options": ["Foundation", "Compact", "Concealer", "Primer", "Blush", "Highlighter", "Setting Spray"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Maybelline", "Sugar", "Swiss Beauty"] },
+    { "key": "shade", "label": "Shade", "options": ["Fair", "Medium", "Tan", "Dark"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Oily", "Dry", "Combination", "All Skin Types"] },
+    { "key": "finish", "label": "Finish", "options": ["Matte", "Dewy", "Natural"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "eyes": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "Above ₹600", "min": 600 }] },
+    { "key": "type", "label": "Type", "options": ["Kajal", "Eyeliner", "Mascara", "Eyeshadow", "Eyebrow Pencil", "Eye Palette"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Maybelline", "Sugar", "Faces Canada"] },
+    { "key": "shade", "label": "Shade", "options": ["Black", "Brown", "Blue", "Multicolor"] },
+    { "key": "finish", "label": "Finish", "options": ["Matte", "Shimmer", "Glossy"] },
+    { "key": "waterproof", "label": "Waterproof", "options": ["Waterproof", "Smudge Proof"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "lips": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹700", "min": 400, "max": 700 }, { "label": "Above ₹700", "min": 700 }] },
+    { "key": "type", "label": "Type", "options": ["Lipstick", "Lip Gloss", "Lip Balm", "Lip Liner", "Liquid Lipstick", "Lip Tint"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Maybelline", "Sugar", "Nykaa"] },
+    { "key": "shade", "label": "Shade", "options": ["Red", "Pink", "Nude", "Brown", "Berry", "Coral"] },
+    { "key": "finish", "label": "Finish", "options": ["Matte", "Glossy", "Satin", "Creamy"] },
+    { "key": "longwear", "label": "Long Wear", "options": ["Long Lasting", "Transfer Proof"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "nails": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹100", "max": 100 }, { "label": "₹100 - ₹250", "min": 100, "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "Above ₹500", "min": 500 }] },
+    { "key": "type", "label": "Type", "options": ["Nail Polish", "Nail Polish Remover", "Nail Art Kit", "Artificial Nails", "Nail Care Tools", "Base & Top Coat"] },
+    { "key": "brand", "label": "Brand", "options": ["Lakme", "Maybelline", "Colorbar", "Insight"] },
+    { "key": "shade", "label": "Shade", "options": ["Red", "Pink", "Nude", "Black", "Blue", "Glitter"] },
+    { "key": "finish", "label": "Finish", "options": ["Glossy", "Matte", "Shimmer", "Gel Finish"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2 - 5", "Pack of 6+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "grooming-appliances": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "type", "label": "Type", "options": ["Hair Dryer", "Trimmer", "Straightener", "Shaver", "Epilator", "Curler"] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Syska", "Havells", "Nova", "Braun"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Unisex"] },
+    { "key": "power", "label": "Power Source", "options": ["Corded", "Cordless", "Rechargeable"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "hair-dryers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹600", "max": 600 }, { "label": "₹600 - ₹1200", "min": 600, "max": 1200 }, { "label": "₹1200 - ₹2500", "min": 1200, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Syska", "Havells", "Nova", "Dyson"] },
+    { "key": "power", "label": "Power", "options": ["Up to 1000 W", "1000 - 1600 W", "1600 - 2000 W", "2000 W+"] },
+    { "key": "heat", "label": "Heat Settings", "options": ["2 Settings", "3 Settings", "4+ Settings"] },
+    { "key": "tech", "label": "Technology", "options": ["Ionic", "Ceramic", "Standard"] },
+    { "key": "foldable", "label": "Foldable", "options": ["Foldable", "Non-Foldable"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "trimmers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹2500", "min": 1500, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Mi", "Havells", "Syska", "Nova"] },
+    { "key": "type", "label": "Type", "options": ["Beard Trimmer", "Hair Clipper", "Body Groomer", "Multi-Grooming Kit", "Ladies Trimmer"] },
+    { "key": "runtime", "label": "Battery Runtime", "options": ["Up to 45 min", "45 - 90 min", "90 min+"] },
+    { "key": "blade", "label": "Blade Material", "options": ["Stainless Steel", "Titanium", "Ceramic"] },
+    { "key": "waterproof", "label": "Washable", "options": ["Waterproof", "Washable Head"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "straighteners": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Syska", "Havells", "Nova", "Vega"] },
+    { "key": "plate", "label": "Plate Material", "options": ["Ceramic", "Titanium", "Tourmaline"] },
+    { "key": "temp", "label": "Max Temperature", "options": ["Up to 180°C", "180 - 210°C", "210°C+"] },
+    { "key": "type", "label": "Type", "options": ["Straightener", "Curler", "Straightening Brush", "Multi-Styler"] },
+    { "key": "heatup", "label": "Heat Up", "options": ["Fast Heat Up", "Standard"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "bath-and-body": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹350", "min": 150, "max": 350 }, { "label": "₹350 - ₹700", "min": 350, "max": 700 }, { "label": "Above ₹700", "min": 700 }] },
+    { "key": "type", "label": "Type", "options": ["Body Wash", "Body Lotion", "Soap", "Body Scrub", "Bath Salts", "Talc"] },
+    { "key": "brand", "label": "Brand", "options": ["Dove", "Nivea", "Pears", "Himalaya"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Dry", "Oily", "Sensitive", "All Skin Types"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "body-washes": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹700", "min": 400, "max": 700 }, { "label": "Above ₹700", "min": 700 }] },
+    { "key": "brand", "label": "Brand", "options": ["Dove", "Nivea", "Fiama", "Pears", "Mamaearth"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Dry", "Oily", "Sensitive", "All Skin Types"] },
+    { "key": "fragrance", "label": "Fragrance", "options": ["Floral", "Fresh", "Fruity", "Woody", "Fragrance Free"] },
+    { "key": "benefit", "label": "Benefit", "options": ["Moisturizing", "Deep Cleansing", "Refreshing", "Exfoliating"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 250 ml", "250 - 500 ml", "500 ml+"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "body-lotions": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+    { "key": "brand", "label": "Brand", "options": ["Nivea", "Vaseline", "Dove", "Himalaya", "Joy"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Dry", "Normal", "Sensitive", "All Skin Types"] },
+    { "key": "benefit", "label": "Benefit", "options": ["Deep Moisture", "Skin Brightening", "Cocoa Butter", "Anti-Tan", "Light Hydration"] },
+    { "key": "spf", "label": "SPF", "options": ["With SPF", "Without SPF"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 200 ml", "200 - 400 ml", "400 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "soaps": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹50", "max": 50 }, { "label": "₹50 - ₹150", "min": 50, "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "Above ₹300", "min": 300 }] },
+    { "key": "brand", "label": "Brand", "options": ["Dove", "Pears", "Dettol", "Lux", "Medimix"] },
+    { "key": "type", "label": "Type", "options": ["Beauty Soap", "Antibacterial", "Ayurvedic", "Glycerin", "Handmade"] },
+    { "key": "skin", "label": "Skin Type", "options": ["Dry", "Oily", "Sensitive", "All Skin Types"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 3 - 4", "Pack of 5+"] },
+    { "key": "weight", "label": "Weight", "options": ["Up to 75 g", "75 - 125 g", "125 g+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "fragrances": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹250", "max": 250 }, { "label": "₹250 - ₹600", "min": 250, "max": 600 }, { "label": "₹600 - ₹1500", "min": 600, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "type", "label": "Type", "options": ["Perfume", "Body Mist", "Deodorant", "Attar", "Gift Set"] },
+    { "key": "brand", "label": "Brand", "options": ["Fogg", "Axe", "Engage", "Wild Stone", "Skinn"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Unisex"] },
+    { "key": "family", "label": "Fragrance Family", "options": ["Woody", "Floral", "Fresh", "Oriental", "Fruity"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 - 200 ml", "200 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "woman-perfumes": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Engage", "Skinn", "Fogg", "Park Avenue"] },
+    { "key": "family", "label": "Fragrance Family", "options": ["Floral", "Fruity", "Fresh", "Oriental", "Vanilla"] },
+    { "key": "concentration", "label": "Type", "options": ["Eau de Parfum", "Eau de Toilette", "Perfume Spray"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 ml+"] },
+    { "key": "longevity", "label": "Longevity", "options": ["4 - 6 hr", "6 - 8 hr", "8 hr+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "man-perfumes": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Fogg", "Wild Stone", "Park Avenue", "Axe", "Skinn"] },
+    { "key": "family", "label": "Fragrance Family", "options": ["Woody", "Fresh", "Aquatic", "Spicy", "Oriental"] },
+    { "key": "concentration", "label": "Type", "options": ["Eau de Parfum", "Eau de Toilette", "Perfume Spray"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 50 ml", "50 - 100 ml", "100 ml+"] },
+    { "key": "longevity", "label": "Longevity", "options": ["4 - 6 hr", "6 - 8 hr", "8 hr+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "body-mists": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹700", "min": 400, "max": 700 }, { "label": "Above ₹700", "min": 700 }] },
+    { "key": "brand", "label": "Brand", "options": ["Engage", "Bath & Body Works", "Plum", "Nykaa"] },
+    { "key": "family", "label": "Fragrance Family", "options": ["Floral", "Fruity", "Fresh", "Vanilla", "Musk"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 ml", "100 - 200 ml", "200 ml+"] },
+    { "key": "gender", "label": "For", "options": ["Women", "Men", "Unisex"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "deodorants": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "₹300 - ₹500", "min": 300, "max": 500 }, { "label": "Above ₹500", "min": 500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Axe", "Fogg", "Nivea", "Park Avenue", "Engage"] },
+    { "key": "type", "label": "Type", "options": ["Spray", "Roll-On", "Stick", "Gift Set"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Unisex"] },
+    { "key": "family", "label": "Fragrance Family", "options": ["Woody", "Fresh", "Floral", "Aquatic"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 100 ml", "100 - 150 ml", "150 ml+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "smart-home-and-security": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1000", "max": 1000 }, { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 }, { "label": "₹3000 - ₹8000", "min": 3000, "max": 8000 }, { "label": "Above ₹8000", "min": 8000 }] },
+    { "key": "type", "label": "Type", "options": ["Smart Bulbs", "Security Cameras", "Smart Locks", "Smart Speakers"] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Mi", "Qubo", "Amazon"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Bluetooth", "Zigbee"] },
+    { "key": "voice", "label": "Voice Assistant", "options": ["Alexa", "Google Assistant", "Both"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "smart-bulbs": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹800", "min": 500, "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "brand", "label": "Brand", "options": ["Philips", "Wipro", "Syska", "Mi", "Havells"] },
+    { "key": "wattage", "label": "Wattage", "options": ["7 - 9 W", "10 - 12 W", "15 W+"] },
+    { "key": "color", "label": "Light Color", "options": ["RGB Multicolor", "Warm White", "Cool White", "Tunable White"] },
+    { "key": "base", "label": "Base Type", "options": ["B22", "E27", "GU10"] },
+    { "key": "voice", "label": "Voice Assistant", "options": ["Alexa", "Google Assistant", "Both"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Bluetooth"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "security-cameras": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1500", "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "₹3000 - ₹6000", "min": 3000, "max": 6000 }, { "label": "Above ₹6000", "min": 6000 }] },
+    { "key": "brand", "label": "Brand", "options": ["CP Plus", "Qubo", "TP-Link", "Mi", "Hikvision"] },
+    { "key": "resolution", "label": "Resolution", "options": ["2 MP (1080p)", "3 MP", "4 MP+", "5 MP+"] },
+    { "key": "type", "label": "Type", "options": ["Indoor", "Outdoor", "Dome", "Bullet", "Doorbell Camera"] },
+    { "key": "features", "label": "Features", "options": ["Night Vision", "Motion Detection", "Two-Way Audio", "360° Rotation"] },
+    { "key": "storage", "label": "Storage", "options": ["SD Card", "Cloud", "SD + Cloud"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Wired", "4G"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "smart-locks": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹5000", "max": 5000 }, { "label": "₹5000 - ₹10000", "min": 5000, "max": 10000 }, { "label": "₹10000 - ₹20000", "min": 10000, "max": 20000 }, { "label": "Above ₹20000", "min": 20000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Godrej", "Yale", "Samsung", "Qubo"] },
+    { "key": "unlock", "label": "Unlock Method", "options": ["Fingerprint", "PIN Code", "RFID Card", "Mobile App", "Key"] },
+    { "key": "type", "label": "Type", "options": ["Door Lock", "Padlock", "Cabinet Lock", "Digital Safe"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Bluetooth", "Offline"] },
+    { "key": "finish", "label": "Finish", "options": ["Black", "Silver", "Gold"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "smart-speakers": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹3000", "max": 3000 }, { "label": "₹3000 - ₹6000", "min": 3000, "max": 6000 }, { "label": "₹6000 - ₹12000", "min": 6000, "max": 12000 }, { "label": "Above ₹12000", "min": 12000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Amazon Echo", "Google Nest", "Apple HomePod", "JBL"] },
+    { "key": "voice", "label": "Voice Assistant", "options": ["Alexa", "Google Assistant", "Siri"] },
+    { "key": "display", "label": "Display", "options": ["With Display", "Without Display"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Bluetooth", "Wi-Fi + Bluetooth"] },
+    { "key": "color", "label": "Color", "options": ["Black", "White", "Grey", "Blue"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+  ]},
+
+  "sports-and-fitness": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1500", "min": 500, "max": 1500 }, { "label": "₹1500 - ₹4000", "min": 1500, "max": 4000 }, { "label": "Above ₹4000", "min": 4000 }] },
+    { "key": "type", "label": "Type", "options": ["Workout Essentials", "Fitness Bands", "Sportswear"] },
+    { "key": "brand", "label": "Brand", "options": ["Nivia", "Decathlon", "Puma", "Boldfit"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Unisex"] },
+    { "key": "sport", "label": "Sport", "options": ["Gym", "Running", "Yoga", "Cricket", "Football", "Badminton"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "workout-essentials": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹800", "min": 300, "max": 800 }, { "label": "₹800 - ₹2000", "min": 800, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "type", "label": "Type", "options": ["Dumbbells", "Resistance Bands", "Yoga Mat", "Skipping Rope", "Gym Gloves", "Shaker Bottle", "Ab Roller", "Kettlebell"] },
+    { "key": "brand", "label": "Brand", "options": ["Boldfit", "Decathlon", "Strauss", "Nivia"] },
+    { "key": "material", "label": "Material", "options": ["Rubber", "PVC", "Steel", "Neoprene", "Foam"] },
+    { "key": "weight", "label": "Weight", "options": ["Up to 2 kg", "2 - 5 kg", "5 - 10 kg", "10 kg+"] },
+    { "key": "level", "label": "Level", "options": ["Beginner", "Intermediate", "Advanced"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "fitness-bands": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1500", "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "₹3000 - ₹6000", "min": 3000, "max": 6000 }, { "label": "Above ₹6000", "min": 6000 }] },
+    { "key": "brand", "label": "Brand", "options": ["Mi", "Noise", "boAt", "Fitbit", "Realme"] },
+    { "key": "type", "label": "Type", "options": ["Fitness Band", "Smartwatch", "Fitness Tracker"] },
+    { "key": "display", "label": "Display", "options": ["AMOLED", "LCD", "LED"] },
+    { "key": "battery", "label": "Battery Life", "options": ["Up to 5 days", "5 - 10 days", "10 days+"] },
+    { "key": "features", "label": "Features", "options": ["Heart Rate", "SpO2", "Sleep Tracking", "GPS", "Bluetooth Calling"] },
+    { "key": "water", "label": "Water Resistance", "options": ["IP67", "IP68", "5 ATM"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "sportswear": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹400", "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "type", "label": "Type", "options": ["T-shirts", "Track Pants", "Shorts", "Jackets", "Sports Bra", "Leggings", "Jerseys"] },
+    { "key": "gender", "label": "For", "options": ["Men", "Women", "Kids", "Unisex"] },
+    { "key": "brand", "label": "Brand", "options": ["Puma", "Nike", "Adidas", "Decathlon"] },
+    { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Grey", "Blue", "Red", "White"] },
+    { "key": "fabric", "label": "Fabric", "options": ["Polyester", "Cotton", "Dri-Fit", "Nylon"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "gifting": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "occasion", "label": "Occasion", "options": ["Birthday", "Anniversary", "Festival", "Wedding", "Housewarming"] },
+    { "key": "for", "label": "For Whom", "options": ["Him", "Her", "Kids", "Couple", "Parents"] },
+    { "key": "type", "label": "Type", "options": ["Gift Hampers", "Personalized", "Chocolates", "Flowers & Plants", "Home Decor", "Accessories"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "birthday-gifts": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "for", "label": "For Whom", "options": ["Him", "Her", "Kids", "Friends", "Parents"] },
+    { "key": "type", "label": "Type", "options": ["Personalized Gifts", "Cakes & Chocolates", "Gift Hampers", "Soft Toys", "Mugs", "Decor"] },
+    { "key": "personalized", "label": "Personalization", "options": ["Personalized", "Ready to Gift"] },
+    { "key": "age", "label": "Age Group", "options": ["Kids", "Teens", "Adults", "Seniors"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "anniversary-gifts": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+    { "key": "for", "label": "For Whom", "options": ["Couple", "Him", "Her", "Parents"] },
+    { "key": "type", "label": "Type", "options": ["Photo Frames", "Couple Gifts", "Jewellery", "Gift Hampers", "Watches", "Decor"] },
+    { "key": "personalized", "label": "Personalization", "options": ["Personalized", "Ready to Gift"] },
+    { "key": "year", "label": "Anniversary", "options": ["1st", "5th", "10th", "25th", "50th"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "festival-gifts": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+    { "key": "festival", "label": "Festival", "options": ["Diwali", "Rakhi", "Holi", "Eid", "Christmas", "Karwa Chauth"] },
+    { "key": "type", "label": "Type", "options": ["Gift Hampers", "Dry Fruits", "Sweets & Chocolates", "Diyas & Decor", "Rakhi Sets", "Pooja Items"] },
+    { "key": "for", "label": "For Whom", "options": ["Family", "Friends", "Corporate", "Kids"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2 - 5", "Pack of 6+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "car-and-bike-accessories": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹800", "min": 300, "max": 800 }, { "label": "₹800 - ₹2000", "min": 800, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "vehicle", "label": "Vehicle Type", "options": ["Car", "Bike", "Scooter"] },
+    { "key": "type", "label": "Type", "options": ["Car Care", "Bike Accessories", "Gadgets & Mounts", "Helmets & Gears"] },
+    { "key": "brand", "label": "Brand", "options": ["3M", "Bosch", "Steelbird", "Autofurnish"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "car-care": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1200", "min": 500, "max": 1200 }, { "label": "Above ₹1200", "min": 1200 }] },
+    { "key": "type", "label": "Type", "options": ["Car Polish", "Car Shampoo", "Microfiber Cloth", "Car Perfume", "Dashboard Polish", "Car Cover", "Vacuum Cleaner", "Seat Covers"] },
+    { "key": "brand", "label": "Brand", "options": ["3M", "Turtle Wax", "Meguiar's", "Autofurnish"] },
+    { "key": "quantity", "label": "Quantity", "options": ["Up to 250 ml", "250 - 500 ml", "500 ml+"] },
+    { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2 - 5", "Pack of 6+"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "bike-accessories": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹800", "min": 300, "max": 800 }, { "label": "₹800 - ₹2000", "min": 800, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "type", "label": "Type", "options": ["Bike Cover", "Handlebar Grips", "Mirrors", "Saddle Bags", "Tank Pads", "Phone Mount", "Bike Lock", "Crash Guard"] },
+    { "key": "brand", "label": "Brand", "options": ["Vega", "Steelbird", "Autofy", "Allextreme"] },
+    { "key": "vehicle", "label": "Vehicle", "options": ["Motorcycle", "Scooter", "Bicycle"] },
+    { "key": "material", "label": "Material", "options": ["Rubber", "Metal", "Polyester", "Leather", "Plastic"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Red", "Silver", "Blue"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "gadgets-and-mounts": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹800", "min": 300, "max": 800 }, { "label": "₹800 - ₹2000", "min": 800, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+    { "key": "type", "label": "Type", "options": ["Phone Mount", "Car Charger", "Dash Cam", "Bluetooth FM Transmitter", "Tyre Inflator", "GPS Tracker", "Parking Sensor"] },
+    { "key": "brand", "label": "Brand", "options": ["Ambrane", "Portronics", "70mai", "Autofy"] },
+    { "key": "vehicle", "label": "Vehicle", "options": ["Car", "Bike"] },
+    { "key": "mount", "label": "Mount Type", "options": ["Dashboard", "Windshield", "AC Vent", "Handlebar", "Magnetic"] },
+    { "key": "connectivity", "label": "Connectivity", "options": ["Bluetooth", "Wi-Fi", "Wired"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]},
+
+  "helmets-and-gears": { "filters": [
+    { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+    { "key": "type", "label": "Type", "options": ["Full Face Helmet", "Open Face Helmet", "Modular Helmet", "Riding Gloves", "Riding Jacket", "Knee Guards"] },
+    { "key": "brand", "label": "Brand", "options": ["Steelbird", "Vega", "Studds", "Axor"] },
+    { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+    { "key": "color", "label": "Color", "options": ["Black", "Red", "White", "Matte Black", "Blue"] },
+    { "key": "cert", "label": "Certification", "options": ["ISI Certified", "DOT Certified", "ECE Certified"] },
+    { "key": "visor", "label": "Visor", "options": ["Clear", "Tinted", "Mirrored", "Dual Visor"] },
+    { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+    { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho"] },
+    { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+  ]}
 }
