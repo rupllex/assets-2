@@ -1,19 +1,1211 @@
-{ "electronics": 
-  {
-  "filters": [
-    { "key": "platform", "label": "Store", "options": ["Amazon", "Flipkart", "Croma"] },
-    { "key": "price", "label": "Price", "options": [
-      { "label": "Under ₹1000", "max": 1000 },
-      { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 },
-      { "label": "₹3000+", "min": 3000 }
-    ]},
-    { "key": "rating", "label": "Rating", "options": [ { "label": "4★ & above", "min": 4 } ] },
-    { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "Aeron"] }
-  ],
-  "subs": {
-    "earbuds-tws": [
-      { "key": "battery", "label": "Battery", "options": ["30 hr", "60 hr"] }
+{
+  "electronics": {
+    "filters": [
+      { "key": "platform", "label": "Store", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹1000", "max": 1000 },
+        { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 },
+        { "label": "₹3000+", "min": 3000 }
+      ]},
+      { "key": "rating", "label": "Rating", "options": [ { "label": "4★ & above", "min": 4 } ] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "Aeron"] }
+    ],
+    "subs": {
+      "earbuds-tws": [
+        { "key": "battery", "label": "Battery", "options": ["30 hr", "60 hr"] }
+      ]
+    }
+  },
+
+  "ethnic-wear": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "type", "label": "Type", "options": ["Kurta", "Kurta Set", "Sherwani", "Nehru Jacket", "Dhoti", "Pathani"] },
+      { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Maroon", "Cream"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Silk", "Linen", "Rayon"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Casual", "Festive", "Wedding"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  }
+  ,
+  "t-shirt": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹300", "max": 300 },
+        { "label": "₹300 - ₹500", "min": 300, "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "Above ₹1000", "min": 1000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Roadster", "Puma", "Jockey"] },
+      { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Grey", "Red", "Green"] },
+      { "key": "neck", "label": "Neck", "options": ["Round Neck", "Polo", "V-Neck", "Henley"] },
+      { "key": "sleeve", "label": "Sleeve", "options": ["Half Sleeve", "Full Sleeve", "Sleeveless"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Polyester", "Cotton Blend"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Printed", "Striped"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "shirt": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Raymond", "Peter England", "Roadster"] },
+      { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["White", "Blue", "Black", "Grey", "Pink", "Green"] },
+      { "key": "fit", "label": "Fit", "options": ["Slim", "Regular", "Relaxed"] },
+      { "key": "sleeve", "label": "Sleeve", "options": ["Full Sleeve", "Half Sleeve"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Linen", "Polyester", "Cotton Blend"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Checked", "Striped", "Printed"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Casual", "Formal", "Party"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "jeans": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Levis", "Pepe Jeans", "Flying Machine", "Roadster"] },
+      { "key": "size", "label": "Waist Size", "options": ["28", "30", "32", "34", "36", "38"] },
+      { "key": "color", "label": "Color", "options": ["Blue", "Dark Blue", "Black", "Grey", "White"] },
+      { "key": "fit", "label": "Fit", "options": ["Slim", "Regular", "Skinny", "Straight", "Relaxed"] },
+      { "key": "wash", "label": "Wash", "options": ["Light Wash", "Dark Wash", "Faded", "Clean Look"] },
+      { "key": "stretch", "label": "Stretch", "options": ["Stretchable", "Non-Stretch"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  }
+  ,
+  "trousers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Raymond", "Peter England", "Roadster"] },
+      { "key": "size", "label": "Waist Size", "options": ["28", "30", "32", "34", "36", "38"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Navy", "Grey", "Beige", "Brown", "Olive"] },
+      { "key": "type", "label": "Type", "options": ["Formal", "Chinos", "Cargo", "Track Pants", "Joggers"] },
+      { "key": "fit", "label": "Fit", "options": ["Slim", "Regular", "Relaxed", "Tapered"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Polyester", "Linen", "Cotton Blend"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "footwear": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Kids", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Puma", "Bata", "Campus"] },
+      { "key": "type", "label": "Type", "options": ["Casual Shoes", "Sports Shoes", "Sneakers", "Formal Shoes", "Sandals", "Floaters", "Slippers", "Heels", "Flats"] },
+      { "key": "size", "label": "Size (UK)", "options": ["5", "6", "7", "8", "9", "10", "11"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Grey", "Brown", "Red"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On", "Velcro", "Buckle"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "watches": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹1000", "max": 1000 },
+        { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 },
+        { "label": "₹3000 - ₹7000", "min": 3000, "max": 7000 },
+        { "label": "Above ₹7000", "min": 7000 }
+      ]},
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Kids", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Titan", "Fastrack", "Casio"] },
+      { "key": "type", "label": "Type", "options": ["Analog", "Digital", "Analog-Digital", "Smartwatch"] },
+      { "key": "strap", "label": "Strap Material", "options": ["Leather", "Metal", "Silicone", "Fabric"] },
+      { "key": "dial", "label": "Dial Color", "options": ["Black", "Blue", "White", "Silver", "Gold"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "sunglasses": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 },
+        { "label": "Above ₹2500", "min": 2500 }
+      ]},
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Kids", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Fastrack", "Ray-Ban", "Vincent Chase"] },
+      { "key": "shape", "label": "Frame Shape", "options": ["Aviator", "Wayfarer", "Round", "Rectangle", "Cat Eye", "Square"] },
+      { "key": "frame", "label": "Frame Material", "options": ["Plastic", "Metal", "Acetate"] },
+      { "key": "lens", "label": "Lens Color", "options": ["Black", "Brown", "Blue", "Green", "Mirrored"] },
+      { "key": "protection", "label": "Protection", "options": ["UV Protected", "Polarized"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "bags-and-wallets": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "type", "label": "Type", "options": ["Backpack", "Wallet", "Handbag", "Sling Bag", "Laptop Bag"] },
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Wildcraft", "Skybags", "Lavie"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "PU", "Fabric", "Nylon", "Polyester"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Blue", "Grey", "Red", "Tan"] },
+      { "key": "capacity", "label": "Capacity", "options": ["Up to 15 L", "15 - 25 L", "25 - 35 L", "35 L+"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "belts": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹300", "max": 300 },
+        { "label": "₹300 - ₹600", "min": 300, "max": 600 },
+        { "label": "₹600 - ₹1000", "min": 600, "max": 1000 },
+        { "label": "Above ₹1000", "min": 1000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Woodland", "Hidesign", "Peter England"] },
+      { "key": "type", "label": "Type", "options": ["Casual", "Formal", "Reversible", "Canvas"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "PU", "Canvas", "Fabric"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan", "Blue", "Grey"] },
+      { "key": "buckle", "label": "Buckle", "options": ["Pin Buckle", "Auto Lock", "Plate Buckle"] },
+      { "key": "size", "label": "Size", "options": ["28", "30", "32", "34", "36", "38", "40"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  }
+  ,
+  "womens": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 },
+        { "label": "Above ₹2000", "min": 2000 }
+      ]},
+      { "key": "type", "label": "Type", "options": ["Ethnic Wear", "Kurtas", "Sarees", "Tops", "Dresses", "Leggings", "Innerwear", "Handbags", "Jewellery"] },
+      { "key": "brand", "label": "Brand", "options": ["Libas", "Biba", "W"] },
+      { "key": "size", "label": "Size", "options": ["XS", "S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Red", "Blue", "Pink", "Green", "Yellow"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Casual", "Party", "Festive", "Wedding", "Office"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "ethnic-special": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹700", "max": 700 },
+        { "label": "₹700 - ₹1500", "min": 700, "max": 1500 },
+        { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 },
+        { "label": "Above ₹3000", "min": 3000 }
+      ]},
+      { "key": "type", "label": "Type", "options": ["Salwar Suit", "Lehenga", "Anarkali", "Kurta Set", "Gown", "Dupatta"] },
+      { "key": "brand", "label": "Brand", "options": ["Libas", "Biba", "W"] },
+      { "key": "size", "label": "Size", "options": ["XS", "S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Red", "Maroon", "Pink", "Blue", "Green", "Black", "Yellow"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Silk", "Georgette", "Rayon", "Chiffon"] },
+      { "key": "work", "label": "Work", "options": ["Embroidered", "Printed", "Zari", "Sequins", "Plain"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Festive", "Wedding", "Party", "Casual"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "kurtas-and-kurtas": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹300", "max": 300 },
+        { "label": "₹300 - ₹600", "min": 300, "max": 600 },
+        { "label": "₹600 - ₹1000", "min": 600, "max": 1000 },
+        { "label": "Above ₹1000", "min": 1000 }
+      ]},
+      { "key": "brand", "label": "Brand", "options": ["Libas", "Biba", "W"] },
+      { "key": "size", "label": "Size", "options": ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Pink", "Green", "Yellow", "Maroon"] },
+      { "key": "type", "label": "Type", "options": ["Straight", "A-Line", "Anarkali", "Kurta Set", "Kurta with Palazzo"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Rayon", "Silk", "Georgette", "Poly Crepe"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Printed", "Embroidered", "Striped"] },
+      { "key": "sleeve", "label": "Sleeve", "options": ["Full Sleeve", "3/4 Sleeve", "Short Sleeve", "Sleeveless"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  },
+
+  "sarees": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [
+        { "label": "Under ₹500", "max": 500 },
+        { "label": "₹500 - ₹1000", "min": 500, "max": 1000 },
+        { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 },
+        { "label": "Above ₹2500", "min": 2500 }
+      ]},
+      { "key": "type", "label": "Saree Type", "options": ["Silk", "Cotton", "Georgette", "Chiffon", "Banarasi", "Kanjivaram", "Net"] },
+      { "key": "brand", "label": "Brand", "options": ["Sangria", "Kalini", "Satrani"] },
+      { "key": "color", "label": "Color", "options": ["Red", "Maroon", "Pink", "Blue", "Green", "Yellow", "Black"] },
+      { "key": "work", "label": "Work", "options": ["Zari", "Embroidered", "Printed", "Woven", "Plain"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Wedding", "Festive", "Party", "Casual", "Office"] },
+      { "key": "blouse", "label": "Blouse", "options": ["With Blouse Piece", "Without Blouse"] },
+      { "key": "rating", "label": "Rating", "options": [
+        { "label": "4★ & above", "min": 4 },
+        { "label": "3★ & above", "min": 3 }
+      ]},
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [
+        { "label": "30% & above", "min": 30 },
+        { "label": "50% & above", "min": 50 },
+        { "label": "70% & above", "min": 70 }
+      ]}
+    ]
+  }
+  ,
+  "electronics": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1000", "max": 1000 }, { "label": "₹1000 - ₹5000", "min": 1000, "max": 5000 }, { "label": "₹5000 - ₹20000", "min": 5000, "max": 20000 }, { "label": "Above ₹20000", "min": 20000 }] },
+      { "key": "type", "label": "Type", "options": ["Laptops", "Computer", "iPads", "Tablets", "Audio", "Printers", "Cameras"] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "HP"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "laptops": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹30000", "max": 30000 }, { "label": "₹30000 - ₹50000", "min": 30000, "max": 50000 }, { "label": "₹50000 - ₹80000", "min": 50000, "max": 80000 }, { "label": "Above ₹80000", "min": 80000 }] },
+      { "key": "brand", "label": "Brand", "options": ["HP", "Dell", "Lenovo", "Asus"] },
+      { "key": "processor", "label": "Processor", "options": ["Intel Core i3", "Intel Core i5", "Intel Core i7", "AMD Ryzen 5", "AMD Ryzen 7"] },
+      { "key": "ram", "label": "RAM", "options": ["4 GB", "8 GB", "16 GB", "32 GB"] },
+      { "key": "storage", "label": "Storage", "options": ["256 GB SSD", "512 GB SSD", "1 TB SSD", "1 TB HDD"] },
+      { "key": "screen", "label": "Screen Size", "options": ["13 - 14 inch", "15 - 16 inch", "17 inch+"] },
+      { "key": "os", "label": "Operating System", "options": ["Windows 11", "macOS", "Chrome OS", "DOS"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "gaming-laptops": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹60000", "max": 60000 }, { "label": "₹60000 - ₹90000", "min": 60000, "max": 90000 }, { "label": "₹90000 - ₹130000", "min": 90000, "max": 130000 }, { "label": "Above ₹130000", "min": 130000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Asus", "Acer", "MSI", "HP", "Lenovo"] },
+      { "key": "processor", "label": "Processor", "options": ["Intel Core i5", "Intel Core i7", "Intel Core i9", "AMD Ryzen 5", "AMD Ryzen 7"] },
+      { "key": "gpu", "label": "Graphics Card", "options": ["RTX 3050", "RTX 4050", "RTX 4060", "RTX 4070", "GTX 1650"] },
+      { "key": "ram", "label": "RAM", "options": ["8 GB", "16 GB", "32 GB"] },
+      { "key": "storage", "label": "Storage", "options": ["512 GB SSD", "1 TB SSD", "2 TB SSD"] },
+      { "key": "refresh", "label": "Refresh Rate", "options": ["60 Hz", "120 Hz", "144 Hz", "165 Hz", "240 Hz"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "computer": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹2000", "min": 500, "max": 2000 }, { "label": "₹2000 - ₹10000", "min": 2000, "max": 10000 }, { "label": "Above ₹10000", "min": 10000 }] },
+      { "key": "type", "label": "Type", "options": ["PCs", "Keyboards", "Mice", "Monitors"] },
+      { "key": "brand", "label": "Brand", "options": ["HP", "Dell", "Logitech", "Zebronics"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wired", "Wireless", "Bluetooth"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Grey", "Silver"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "pcs": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹20000", "max": 20000 }, { "label": "₹20000 - ₹40000", "min": 20000, "max": 40000 }, { "label": "₹40000 - ₹80000", "min": 40000, "max": 80000 }, { "label": "Above ₹80000", "min": 80000 }] },
+      { "key": "brand", "label": "Brand", "options": ["HP", "Dell", "Lenovo", "Asus"] },
+      { "key": "type", "label": "Type", "options": ["Desktop Tower", "All-in-One", "Mini PC", "Gaming PC"] },
+      { "key": "processor", "label": "Processor", "options": ["Intel Core i3", "Intel Core i5", "Intel Core i7", "AMD Ryzen 5"] },
+      { "key": "ram", "label": "RAM", "options": ["4 GB", "8 GB", "16 GB", "32 GB"] },
+      { "key": "storage", "label": "Storage", "options": ["256 GB SSD", "512 GB SSD", "1 TB SSD", "1 TB HDD"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "keyboards": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1500", "min": 500, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Logitech", "Zebronics", "Redragon"] },
+      { "key": "type", "label": "Type", "options": ["Membrane", "Mechanical", "Combo (Keyboard + Mouse)"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wired", "Wireless", "Bluetooth"] },
+      { "key": "backlit", "label": "Backlight", "options": ["RGB", "Single Color", "No Backlight"] },
+      { "key": "layout", "label": "Size", "options": ["Full Size", "TKL", "60%"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "mice": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹800", "min": 300, "max": 800 }, { "label": "₹800 - ₹2000", "min": 800, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Logitech", "Zebronics", "HP"] },
+      { "key": "type", "label": "Type", "options": ["Standard", "Gaming", "Ergonomic"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wired", "Wireless 2.4 GHz", "Bluetooth"] },
+      { "key": "dpi", "label": "DPI", "options": ["Up to 1200", "1200 - 3200", "3200 - 8000", "8000+"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Grey", "Blue"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "monitors": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹7000", "max": 7000 }, { "label": "₹7000 - ₹12000", "min": 7000, "max": 12000 }, { "label": "₹12000 - ₹25000", "min": 12000, "max": 25000 }, { "label": "Above ₹25000", "min": 25000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Dell", "LG", "Samsung", "Acer"] },
+      { "key": "size", "label": "Screen Size", "options": ["19 - 22 inch", "23 - 24 inch", "27 inch", "32 inch+"] },
+      { "key": "resolution", "label": "Resolution", "options": ["HD", "Full HD", "2K QHD", "4K UHD"] },
+      { "key": "refresh", "label": "Refresh Rate", "options": ["60 Hz", "75 Hz", "100 Hz", "144 Hz", "165 Hz"] },
+      { "key": "panel", "label": "Panel", "options": ["IPS", "VA", "TN"] },
+      { "key": "curved", "label": "Display", "options": ["Flat", "Curved"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "ipads": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹30000", "max": 30000 }, { "label": "₹30000 - ₹50000", "min": 30000, "max": 50000 }, { "label": "₹50000 - ₹80000", "min": 50000, "max": 80000 }, { "label": "Above ₹80000", "min": 80000 }] },
+      { "key": "model", "label": "Model", "options": ["iPad", "iPad Air", "iPad Pro", "iPad Mini"] },
+      { "key": "storage", "label": "Storage", "options": ["64 GB", "128 GB", "256 GB", "512 GB", "1 TB"] },
+      { "key": "screen", "label": "Screen Size", "options": ["8 - 9 inch", "10 - 11 inch", "12 - 13 inch"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Wi-Fi + Cellular"] },
+      { "key": "color", "label": "Color", "options": ["Space Grey", "Silver", "Blue", "Pink", "Starlight"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "10% & above", "min": 10 }, { "label": "30% & above", "min": 30 }] }
+    ]
+  },
+
+  "tablets": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹10000", "max": 10000 }, { "label": "₹10000 - ₹20000", "min": 10000, "max": 20000 }, { "label": "₹20000 - ₹35000", "min": 20000, "max": 35000 }, { "label": "Above ₹35000", "min": 35000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Samsung", "Lenovo", "Realme", "Xiaomi"] },
+      { "key": "ram", "label": "RAM", "options": ["3 GB", "4 GB", "6 GB", "8 GB"] },
+      { "key": "storage", "label": "Storage", "options": ["32 GB", "64 GB", "128 GB", "256 GB"] },
+      { "key": "screen", "label": "Screen Size", "options": ["Up to 8 inch", "8 - 10 inch", "10 inch+"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wi-Fi", "Wi-Fi + 4G/5G"] },
+      { "key": "battery", "label": "Battery", "options": ["Up to 5000 mAh", "5000 - 8000 mAh", "8000 mAh+"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "audio": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1500", "min": 500, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "type", "label": "Type", "options": ["Earbuds TWS", "Neckband", "Wired Earphones", "Speakers", "Headphones"] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "JBL", "Realme"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["Wireless", "Wired"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Red", "Grey"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "earbuds-tws": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "Realme", "OnePlus"] },
+      { "key": "battery", "label": "Battery Life", "options": ["Up to 20 hr", "20 - 40 hr", "40 - 60 hr", "60 hr+"] },
+      { "key": "anc", "label": "Noise Cancellation", "options": ["ANC", "ENC", "None"] },
+      { "key": "bluetooth", "label": "Bluetooth", "options": ["5.0", "5.1", "5.2", "5.3"] },
+      { "key": "latency", "label": "Gaming Mode", "options": ["Low Latency"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Green", "Pink"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "bluetooth-neckbands": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "Noise", "Realme", "OnePlus"] },
+      { "key": "battery", "label": "Battery Life", "options": ["Up to 20 hr", "20 - 40 hr", "40 - 60 hr", "60 hr+"] },
+      { "key": "anc", "label": "Noise Cancellation", "options": ["ENC", "None"] },
+      { "key": "bluetooth", "label": "Bluetooth", "options": ["5.0", "5.1", "5.2", "5.3"] },
+      { "key": "charging", "label": "Fast Charge", "options": ["10 min = 10+ hr", "Standard"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Red", "Green"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "wired-earphones": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "JBL", "Realme", "Sony"] },
+      { "key": "connector", "label": "Connector", "options": ["3.5 mm", "Type-C", "Lightning"] },
+      { "key": "mic", "label": "Mic", "options": ["With Mic", "Without Mic"] },
+      { "key": "type", "label": "Type", "options": ["In-Ear", "Earbud", "Over-Ear"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Red"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "speakers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1000", "max": 1000 }, { "label": "₹1000 - ₹3000", "min": 1000, "max": 3000 }, { "label": "₹3000 - ₹8000", "min": 3000, "max": 8000 }, { "label": "Above ₹8000", "min": 8000 }] },
+      { "key": "brand", "label": "Brand", "options": ["boAt", "JBL", "Sony", "Zebronics"] },
+      { "key": "type", "label": "Type", "options": ["Bluetooth Speaker", "Soundbar", "Home Theatre", "Party Speaker"] },
+      { "key": "power", "label": "Power Output", "options": ["Up to 10 W", "10 - 30 W", "30 - 100 W", "100 W+"] },
+      { "key": "battery", "label": "Battery Life", "options": ["Up to 8 hr", "8 - 15 hr", "15 hr+"] },
+      { "key": "water", "label": "Water Resistance", "options": ["IPX5", "IPX7", "None"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Red", "Grey"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "printers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹5000", "max": 5000 }, { "label": "₹5000 - ₹10000", "min": 5000, "max": 10000 }, { "label": "₹10000 - ₹20000", "min": 10000, "max": 20000 }, { "label": "Above ₹20000", "min": 20000 }] },
+      { "key": "brand", "label": "Brand", "options": ["HP", "Canon", "Epson", "Brother"] },
+      { "key": "type", "label": "Type", "options": ["Inkjet", "Ink Tank", "Laser", "Thermal"] },
+      { "key": "function", "label": "Function", "options": ["Print Only", "Print + Scan + Copy", "All-in-One with Fax"] },
+      { "key": "print", "label": "Print Color", "options": ["Color", "Black & White"] },
+      { "key": "connectivity", "label": "Connectivity", "options": ["USB", "Wi-Fi", "Bluetooth"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "cameras": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹5000", "max": 5000 }, { "label": "₹5000 - ₹25000", "min": 5000, "max": 25000 }, { "label": "₹25000 - ₹60000", "min": 25000, "max": 60000 }, { "label": "Above ₹60000", "min": 60000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Canon", "Nikon", "Sony", "GoPro"] },
+      { "key": "type", "label": "Type", "options": ["DSLR", "Mirrorless", "Point & Shoot", "Action Camera", "Instant Camera"] },
+      { "key": "megapixel", "label": "Megapixels", "options": ["Up to 16 MP", "16 - 24 MP", "24 - 32 MP", "32 MP+"] },
+      { "key": "video", "label": "Video Quality", "options": ["Full HD", "4K", "6K+"] },
+      { "key": "lens", "label": "Lens", "options": ["Body Only", "With Kit Lens", "With Dual Lens"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "10% & above", "min": 10 }, { "label": "30% & above", "min": 30 }] }
+    ]
+  }
+  ,
+  "fashion": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "type", "label": "Type", "options": ["Menswear", "Women's", "Kids'", "Footwear", "Bags & Wallets", "Accessories"] },
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Kids", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Roadster", "Libas", "Puma"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Red", "Green", "Pink"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "menswear": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "type", "label": "Type", "options": ["Ethnic Wear", "T-shirt", "Shirt", "Jeans", "Trousers", "Footwear", "Watches", "Sunglasses", "Bags & Wallets", "Belts"] },
+      { "key": "brand", "label": "Brand", "options": ["Roadster", "Raymond", "Puma", "Levis"] },
+      { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Grey", "Green"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Polyester", "Denim", "Linen"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "kids": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Boys' Clothing", "Girls' Clothing", "Baby Clothing", "Footwear", "School Bags", "Toys & Accessories"] },
+      { "key": "gender", "label": "Gender", "options": ["Boys", "Girls", "Unisex"] },
+      { "key": "age", "label": "Age Group", "options": ["0 - 2 Years", "3 - 5 Years", "6 - 8 Years", "9 - 12 Years"] },
+      { "key": "brand", "label": "Brand", "options": ["Hopscotch", "Puma", "Skybags"] },
+      { "key": "color", "label": "Color", "options": ["Blue", "Pink", "Red", "Green", "Yellow", "White"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "accessories": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Watches", "Sunglasses", "Belts", "Wallets", "Jewellery", "Hair Accessories", "Ties & Cufflinks", "Mobile Covers", "Screen Guards", "Chargers & Adapters", "Phone Holders & Stands"] },
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Kids", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Titan", "Fastrack", "Ambrane"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Blue", "Gold", "Silver"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "Metal", "Plastic", "Silicone", "Fabric"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "tops": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Libas", "Biba", "W"] },
+      { "key": "size", "label": "Size", "options": ["XS", "S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Pink", "Blue", "Red", "Yellow"] },
+      { "key": "type", "label": "Type", "options": ["Casual Top", "Crop Top", "Tunic", "Peplum", "Shirt Style"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Rayon", "Polyester", "Georgette"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Printed", "Striped", "Embroidered"] },
+      { "key": "sleeve", "label": "Sleeve", "options": ["Full Sleeve", "3/4 Sleeve", "Short Sleeve", "Sleeveless"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "dresses": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Libas", "Biba", "W"] },
+      { "key": "size", "label": "Size", "options": ["XS", "S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Red", "Blue", "Pink", "Green", "Yellow"] },
+      { "key": "type", "label": "Type", "options": ["Maxi", "Midi", "A-Line", "Bodycon", "Skater", "Shirt Dress"] },
+      { "key": "length", "label": "Length", "options": ["Mini", "Knee Length", "Midi", "Maxi"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Printed", "Floral", "Striped"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Casual", "Party", "Office", "Beach"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "leggings-and-palazzos": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+      { "key": "type", "label": "Type", "options": ["Leggings", "Palazzo", "Jeggings", "Churidar", "Salwar"] },
+      { "key": "brand", "label": "Brand", "options": ["Biba", "W", "Go Colors"] },
+      { "key": "size", "label": "Size", "options": ["Free Size", "S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Maroon", "Grey", "Pink"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Rayon", "Lycra", "Polyester"] },
+      { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2", "Pack of 3"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "innerwear": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹400", "min": 200, "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "Above ₹800", "min": 800 }] },
+      { "key": "type", "label": "Type", "options": ["Bra", "Panties", "Camisole", "Shapewear", "Slip"] },
+      { "key": "brand", "label": "Brand", "options": ["Jockey", "Amante", "Clovia"] },
+      { "key": "size", "label": "Size", "options": ["S", "M", "L", "XL", "XXL"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Skin", "Pink", "Red"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Modal", "Nylon", "Lycra"] },
+      { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2", "Pack of 3", "Pack of 5"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "handbags": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+      { "key": "type", "label": "Type", "options": ["Tote", "Satchel", "Clutch", "Shoulder Bag", "Hobo"] },
+      { "key": "brand", "label": "Brand", "options": ["Lavie", "Caprese", "Hidesign"] },
+      { "key": "material", "label": "Material", "options": ["PU", "Leather", "Fabric", "Canvas"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan", "Red", "Pink", "Blue"] },
+      { "key": "closure", "label": "Closure", "options": ["Zip", "Magnetic Snap", "Flap", "Button"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "jewellery": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1500", "min": 500, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+      { "key": "type", "label": "Type", "options": ["Necklace", "Earrings", "Bangles", "Rings", "Bracelets", "Anklets", "Jewellery Set"] },
+      { "key": "brand", "label": "Brand", "options": ["Zaveri Pearls", "Voylla", "Sukkhi"] },
+      { "key": "material", "label": "Material", "options": ["Gold Plated", "Silver", "Brass", "Oxidised", "Alloy"] },
+      { "key": "color", "label": "Color", "options": ["Gold", "Silver", "Rose Gold", "Multicolor"] },
+      { "key": "gender", "label": "Gender", "options": ["Women", "Men", "Kids"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Daily Wear", "Party", "Wedding", "Festive"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "boys-clothing": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["T-shirts", "Shirts", "Jeans", "Shorts", "Ethnic Wear", "Clothing Sets"] },
+      { "key": "age", "label": "Age Group", "options": ["2 - 4 Years", "5 - 7 Years", "8 - 10 Years", "11 - 14 Years"] },
+      { "key": "brand", "label": "Brand", "options": ["Hopscotch", "Puma", "Allen Solly"] },
+      { "key": "color", "label": "Color", "options": ["Blue", "Black", "Red", "Green", "White", "Grey"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Polyester", "Denim"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "girls-clothing": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Dresses", "Tops", "Ethnic Wear", "Jeans & Leggings", "Skirts", "Clothing Sets"] },
+      { "key": "age", "label": "Age Group", "options": ["2 - 4 Years", "5 - 7 Years", "8 - 10 Years", "11 - 14 Years"] },
+      { "key": "brand", "label": "Brand", "options": ["Hopscotch", "Biba", "Allen Solly"] },
+      { "key": "color", "label": "Color", "options": ["Pink", "Red", "Blue", "Yellow", "White", "Purple"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Polyester", "Net", "Georgette"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "baby-clothing": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Rompers", "Clothing Sets", "Bodysuits", "Sleepwear", "Winter Wear"] },
+      { "key": "age", "label": "Age", "options": ["0 - 3 Months", "3 - 6 Months", "6 - 12 Months", "1 - 2 Years"] },
+      { "key": "gender", "label": "Gender", "options": ["Boy", "Girl", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Mothercare", "Babyhug", "Mee Mee"] },
+      { "key": "fabric", "label": "Fabric", "options": ["Cotton", "Organic Cotton", "Fleece"] },
+      { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2", "Pack of 3", "Pack of 5"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "kids-footwear": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "gender", "label": "Gender", "options": ["Boys", "Girls", "Unisex"] },
+      { "key": "type", "label": "Type", "options": ["Sandals", "Sports Shoes", "School Shoes", "Casual Shoes", "Slippers", "Clogs"] },
+      { "key": "size", "label": "Size (UK)", "options": ["6", "8", "10", "12", "1", "3", "5"] },
+      { "key": "brand", "label": "Brand", "options": ["Bata", "Campus", "Puma"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Red", "Pink", "White"] },
+      { "key": "closure", "label": "Closure", "options": ["Velcro", "Lace-Up", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "school-bags": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Skybags", "Wildcraft", "American Tourister"] },
+      { "key": "type", "label": "Type", "options": ["Backpack", "Trolley Bag", "Lunch Bag", "Pencil Pouch"] },
+      { "key": "capacity", "label": "Capacity", "options": ["Up to 15 L", "15 - 25 L", "25 L+"] },
+      { "key": "design", "label": "Design", "options": ["Plain", "Cartoon Print", "Sports", "Floral"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Red", "Pink", "Green"] },
+      { "key": "material", "label": "Material", "options": ["Polyester", "Nylon", "Canvas"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "toys-and-accessories": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+      { "key": "type", "label": "Type", "options": ["Soft Toys", "Educational", "Action Figures", "Board Games", "Remote Control", "Hair Accessories"] },
+      { "key": "age", "label": "Age Group", "options": ["0 - 2 Years", "3 - 5 Years", "6 - 8 Years", "9 Years+"] },
+      { "key": "gender", "label": "Gender", "options": ["Boys", "Girls", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Funskool", "Hamleys", "Lego"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-casual-shoes": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Puma", "Bata", "Campus"] },
+      { "key": "type", "label": "Type", "options": ["Sneakers", "Loafers", "Boat Shoes", "Canvas"] },
+      { "key": "size", "label": "Size (UK)", "options": ["6", "7", "8", "9", "10", "11"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Grey", "Brown"] },
+      { "key": "material", "label": "Material", "options": ["Synthetic", "Leather", "Canvas", "Mesh"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-sports-shoes": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Puma", "Campus", "Adidas", "Nike"] },
+      { "key": "type", "label": "Type", "options": ["Running", "Training", "Walking", "Football", "Cricket", "Badminton"] },
+      { "key": "size", "label": "Size (UK)", "options": ["6", "7", "8", "9", "10", "11"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Grey", "Red"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-sandals-and-floaters": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1200", "min": 600, "max": 1200 }, { "label": "Above ₹1200", "min": 1200 }] },
+      { "key": "brand", "label": "Brand", "options": ["Bata", "Campus", "Sparx"] },
+      { "key": "type", "label": "Type", "options": ["Sandals", "Floaters", "Slippers", "Flip Flops"] },
+      { "key": "size", "label": "Size (UK)", "options": ["6", "7", "8", "9", "10", "11"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Blue", "Grey", "Tan"] },
+      { "key": "material", "label": "Material", "options": ["Synthetic", "Leather", "EVA", "Rubber"] },
+      { "key": "closure", "label": "Closure", "options": ["Velcro", "Buckle", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-formal-shoes": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Bata", "Red Chief", "Hush Puppies"] },
+      { "key": "type", "label": "Type", "options": ["Oxford", "Derby", "Monk Strap", "Loafers", "Slip-On"] },
+      { "key": "size", "label": "Size (UK)", "options": ["6", "7", "8", "9", "10", "11"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "Synthetic", "Patent"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On", "Buckle"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-casual-shoes-and-sneakers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Puma", "Bata", "Campus"] },
+      { "key": "type", "label": "Type", "options": ["Sneakers", "Loafers", "Ballerinas", "Canvas"] },
+      { "key": "size", "label": "Size (UK)", "options": ["3", "4", "5", "6", "7", "8"] },
+      { "key": "color", "label": "Color", "options": ["White", "Black", "Pink", "Blue", "Grey"] },
+      { "key": "material", "label": "Material", "options": ["Synthetic", "Canvas", "Mesh", "Leather"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-heels-and-flats": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹400", "max": 400 }, { "label": "₹400 - ₹800", "min": 400, "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+      { "key": "brand", "label": "Brand", "options": ["Bata", "Metro", "Catwalk"] },
+      { "key": "type", "label": "Type", "options": ["Block Heels", "Stilettos", "Wedges", "Flats", "Ballerinas", "Platforms"] },
+      { "key": "heel", "label": "Heel Height", "options": ["Flat", "Low (1 - 2 in)", "Mid (2 - 3 in)", "High (3 in+)"] },
+      { "key": "size", "label": "Size (UK)", "options": ["3", "4", "5", "6", "7", "8"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Gold", "Silver", "Red", "Nude", "White"] },
+      { "key": "material", "label": "Material", "options": ["Synthetic", "Leather", "Fabric"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Casual", "Party", "Wedding", "Office"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-sports-shoes": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Puma", "Campus", "Adidas", "Nike"] },
+      { "key": "type", "label": "Type", "options": ["Running", "Training", "Walking", "Gym"] },
+      { "key": "size", "label": "Size (UK)", "options": ["3", "4", "5", "6", "7", "8"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Pink", "Blue", "Grey"] },
+      { "key": "closure", "label": "Closure", "options": ["Lace-Up", "Slip-On"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-sandals-and-slippers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1200", "min": 600, "max": 1200 }, { "label": "Above ₹1200", "min": 1200 }] },
+      { "key": "brand", "label": "Brand", "options": ["Bata", "Crocs", "Sparx"] },
+      { "key": "type", "label": "Type", "options": ["Sandals", "Slippers", "Flip Flops", "Sliders"] },
+      { "key": "size", "label": "Size (UK)", "options": ["3", "4", "5", "6", "7", "8"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Pink", "Blue", "White", "Gold"] },
+      { "key": "material", "label": "Material", "options": ["Synthetic", "EVA", "Rubber", "Leather"] },
+      { "key": "occasion", "label": "Occasion", "options": ["Daily Wear", "Party", "Beach"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-backpacks": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "Above ₹2000", "min": 2000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Wildcraft", "Skybags", "American Tourister"] },
+      { "key": "type", "label": "Type", "options": ["Laptop Backpack", "Casual", "Travel", "Anti-Theft"] },
+      { "key": "capacity", "label": "Capacity", "options": ["Up to 15 L", "15 - 25 L", "25 - 35 L", "35 L+"] },
+      { "key": "laptop", "label": "Laptop Fit", "options": ["Up to 14 inch", "15.6 inch", "17 inch"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Grey", "Green", "Red"] },
+      { "key": "material", "label": "Material", "options": ["Polyester", "Nylon", "Canvas", "Leather"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mens-wallets": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Woodland", "Hidesign", "Wildcraft"] },
+      { "key": "type", "label": "Type", "options": ["Bi-Fold", "Tri-Fold", "Card Holder", "Zip Around"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "PU", "Fabric"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan", "Blue"] },
+      { "key": "rfid", "label": "Protection", "options": ["RFID Protected"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-handbags": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹500", "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "₹1000 - ₹2500", "min": 1000, "max": 2500 }, { "label": "Above ₹2500", "min": 2500 }] },
+      { "key": "brand", "label": "Brand", "options": ["Lavie", "Caprese", "Hidesign"] },
+      { "key": "type", "label": "Type", "options": ["Tote", "Satchel", "Clutch", "Shoulder Bag", "Hobo"] },
+      { "key": "material", "label": "Material", "options": ["PU", "Leather", "Fabric", "Canvas"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan", "Red", "Pink", "Blue"] },
+      { "key": "closure", "label": "Closure", "options": ["Zip", "Magnetic Snap", "Flap", "Button"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "womens-sling-bags": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+      { "key": "brand", "label": "Brand", "options": ["Lavie", "Caprese", "Baggit"] },
+      { "key": "type", "label": "Type", "options": ["Sling", "Crossbody", "Mini Bag", "Belt Bag"] },
+      { "key": "material", "label": "Material", "options": ["PU", "Leather", "Fabric", "Nylon"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Pink", "Red", "Blue", "White"] },
+      { "key": "closure", "label": "Closure", "options": ["Zip", "Magnetic Snap", "Flap"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "wallets": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "gender", "label": "Gender", "options": ["Men", "Women", "Unisex"] },
+      { "key": "brand", "label": "Brand", "options": ["Woodland", "Hidesign", "Lavie"] },
+      { "key": "type", "label": "Type", "options": ["Bi-Fold", "Tri-Fold", "Card Holder", "Clutch Wallet", "Zip Around"] },
+      { "key": "material", "label": "Material", "options": ["Leather", "PU", "Fabric"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Brown", "Tan", "Red", "Blue"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "hair-accessories": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹100", "max": 100 }, { "label": "₹100 - ₹250", "min": 100, "max": 250 }, { "label": "₹250 - ₹500", "min": 250, "max": 500 }, { "label": "Above ₹500", "min": 500 }] },
+      { "key": "type", "label": "Type", "options": ["Hair Clips", "Hair Bands", "Scrunchies", "Claw Clips", "Hair Pins", "Combs"] },
+      { "key": "material", "label": "Material", "options": ["Plastic", "Metal", "Fabric", "Pearl"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Pink", "Gold", "Multicolor", "White"] },
+      { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2 - 5", "Pack of 6+"] },
+      { "key": "gender", "label": "For", "options": ["Women", "Girls"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "ties-cufflinks-and-pocket-squares": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "₹600 - ₹1000", "min": 600, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Ties", "Bow Ties", "Cufflinks", "Pocket Squares", "Tie Pins", "Gift Sets"] },
+      { "key": "brand", "label": "Brand", "options": ["Raymond", "Peter England", "Van Heusen"] },
+      { "key": "material", "label": "Material", "options": ["Silk", "Polyester", "Metal", "Cotton"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Red", "Silver", "Gold", "Maroon"] },
+      { "key": "pattern", "label": "Pattern", "options": ["Solid", "Striped", "Checked", "Printed"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy", "IndiaMART"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mobiles": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹10000", "max": 10000 }, { "label": "₹10000 - ₹20000", "min": 10000, "max": 20000 }, { "label": "₹20000 - ₹40000", "min": 20000, "max": 40000 }, { "label": "Above ₹40000", "min": 40000 }] },
+      { "key": "type", "label": "Type", "options": ["Android", "iPhone", "Feature Phones", "Power Banks", "Accessories"] },
+      { "key": "brand", "label": "Brand", "options": ["Samsung", "Redmi", "Realme", "Apple"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "android": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹10000", "max": 10000 }, { "label": "₹10000 - ₹20000", "min": 10000, "max": 20000 }, { "label": "₹20000 - ₹35000", "min": 20000, "max": 35000 }, { "label": "Above ₹35000", "min": 35000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Samsung", "Redmi", "Realme", "OnePlus", "Vivo"] },
+      { "key": "ram", "label": "RAM", "options": ["4 GB", "6 GB", "8 GB", "12 GB"] },
+      { "key": "storage", "label": "Storage", "options": ["64 GB", "128 GB", "256 GB", "512 GB"] },
+      { "key": "battery", "label": "Battery", "options": ["Up to 4000 mAh", "4000 - 5000 mAh", "5000 mAh+"] },
+      { "key": "camera", "label": "Rear Camera", "options": ["Up to 13 MP", "13 - 50 MP", "50 - 108 MP", "108 MP+"] },
+      { "key": "screen", "label": "Screen Size", "options": ["Up to 6.1 inch", "6.1 - 6.5 inch", "6.5 inch+"] },
+      { "key": "network", "label": "Network", "options": ["5G", "4G"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "iphone": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹50000", "max": 50000 }, { "label": "₹50000 - ₹80000", "min": 50000, "max": 80000 }, { "label": "₹80000 - ₹120000", "min": 80000, "max": 120000 }, { "label": "Above ₹120000", "min": 120000 }] },
+      { "key": "model", "label": "Model", "options": ["iPhone 14", "iPhone 15", "iPhone 16", "iPhone 17"] },
+      { "key": "storage", "label": "Storage", "options": ["128 GB", "256 GB", "512 GB", "1 TB"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Pink", "Green"] },
+      { "key": "condition", "label": "Condition", "options": ["New", "Renewed"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "10% & above", "min": 10 }, { "label": "30% & above", "min": 30 }] }
+    ]
+  },
+
+  "feature-phones": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹1000", "max": 1000 }, { "label": "₹1000 - ₹2000", "min": 1000, "max": 2000 }, { "label": "₹2000 - ₹3500", "min": 2000, "max": 3500 }, { "label": "Above ₹3500", "min": 3500 }] },
+      { "key": "brand", "label": "Brand", "options": ["Nokia", "Lava", "Itel", "Jio"] },
+      { "key": "sim", "label": "SIM", "options": ["Single SIM", "Dual SIM"] },
+      { "key": "network", "label": "Network", "options": ["4G", "2G"] },
+      { "key": "camera", "label": "Camera", "options": ["With Camera", "Without Camera"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Grey", "Red"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }] }
+    ]
+  },
+
+  "power-banks": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹800", "max": 800 }, { "label": "₹800 - ₹1500", "min": 800, "max": 1500 }, { "label": "₹1500 - ₹3000", "min": 1500, "max": 3000 }, { "label": "Above ₹3000", "min": 3000 }] },
+      { "key": "brand", "label": "Brand", "options": ["Mi", "Ambrane", "Realme", "Anker"] },
+      { "key": "capacity", "label": "Capacity", "options": ["Up to 10000 mAh", "10000 mAh", "20000 mAh", "20000 mAh+"] },
+      { "key": "output", "label": "Output", "options": ["Up to 18 W", "18 - 30 W", "30 W+"] },
+      { "key": "ports", "label": "Ports", "options": ["Single", "Dual", "Multi"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue", "Red"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Croma"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mobile-covers": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "phone", "label": "Phone Brand", "options": ["Apple", "Samsung", "Redmi", "Realme", "OnePlus", "Vivo"] },
+      { "key": "type", "label": "Type", "options": ["Back Cover", "Flip Cover", "Pouch", "Bumper"] },
+      { "key": "material", "label": "Material", "options": ["Silicone", "TPU", "Leather", "Hard Plastic", "Glass"] },
+      { "key": "design", "label": "Design", "options": ["Plain", "Printed", "Transparent"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Blue", "Clear", "Red", "Pink"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "screen-guards": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹150", "max": 150 }, { "label": "₹150 - ₹300", "min": 150, "max": 300 }, { "label": "₹300 - ₹600", "min": 300, "max": 600 }, { "label": "Above ₹600", "min": 600 }] },
+      { "key": "phone", "label": "Phone Brand", "options": ["Apple", "Samsung", "Redmi", "Realme", "OnePlus", "Vivo"] },
+      { "key": "type", "label": "Type", "options": ["Tempered Glass", "Privacy", "Matte", "Film"] },
+      { "key": "coverage", "label": "Coverage", "options": ["Full Coverage", "Edge to Edge", "Standard"] },
+      { "key": "pack", "label": "Pack Of", "options": ["Single", "Pack of 2", "Pack of 3"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "mobile-chargers-and-adapters": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹300", "max": 300 }, { "label": "₹300 - ₹700", "min": 300, "max": 700 }, { "label": "₹700 - ₹1500", "min": 700, "max": 1500 }, { "label": "Above ₹1500", "min": 1500 }] },
+      { "key": "brand", "label": "Brand", "options": ["Mi", "Ambrane", "Realme", "Anker"] },
+      { "key": "type", "label": "Type", "options": ["Wall Charger", "Cable", "Car Charger", "Wireless Charger", "Adapter"] },
+      { "key": "power", "label": "Power", "options": ["Up to 18 W", "18 - 33 W", "33 - 65 W", "65 W+"] },
+      { "key": "connector", "label": "Connector", "options": ["Type-C", "Lightning", "Micro-USB"] },
+      { "key": "color", "label": "Color", "options": ["Black", "White", "Blue"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
+    ]
+  },
+
+  "phone-holders-and-stands": {
+    "filters": [
+      { "key": "price", "label": "Price", "options": [{ "label": "Under ₹200", "max": 200 }, { "label": "₹200 - ₹500", "min": 200, "max": 500 }, { "label": "₹500 - ₹1000", "min": 500, "max": 1000 }, { "label": "Above ₹1000", "min": 1000 }] },
+      { "key": "type", "label": "Type", "options": ["Desk Stand", "Car Mount", "Bike Mount", "Ring Holder", "Tripod", "Selfie Stick"] },
+      { "key": "brand", "label": "Brand", "options": ["Ambrane", "Portronics", "Zebronics"] },
+      { "key": "material", "label": "Material", "options": ["Plastic", "Metal", "Silicone", "Aluminium"] },
+      { "key": "color", "label": "Color", "options": ["Black", "Silver", "White", "Blue"] },
+      { "key": "rating", "label": "Rating", "options": [{ "label": "4★ & above", "min": 4 }, { "label": "3★ & above", "min": 3 }] },
+      { "key": "platform", "label": "Platform", "options": ["Amazon", "Flipkart", "Meesho", "Shopsy"] },
+      { "key": "discount", "label": "Discount", "options": [{ "label": "30% & above", "min": 30 }, { "label": "50% & above", "min": 50 }, { "label": "70% & above", "min": 70 }] }
     ]
   }
 }
-  } 
