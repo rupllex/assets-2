@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "cat": "electronics",
+      "sub_category": "laptops",
+      "micro_category": "gaming laptops",
+      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
+      "price": 1349,
+      "mrp": 7999,
+      "offer": "83% off",
+      "image": "https://via.placeholder.com/300",
+      "main_store": "Amazon",
+      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
+    }
+  ]
+}
