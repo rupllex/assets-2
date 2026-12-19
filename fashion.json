@@ -58,4 +58,18 @@
       { "url": "https://www.youtube.com/shorts/KiaqamDbp2g", "label": "Review" }
     ]
   }
+  {
+  "id": 101,
+  "cat": "fashion",
+  "group": "men",
+  "sub": "t-shirt",
+  "title": "Men Cotton Round Neck T-Shirt",
+  "image": "https://...",
+  "price": 499,
+  "mrp": 999,
+  "rating": 4.2,
+  "ratings_count": 120,
+  "platform": "amazon",
+  "url": "https://amzn.to/xxx"
+}
 ]
