@@ -267,4 +267,17 @@
       }
     ]
   }
+    {
+    "id": 201,
+    "cat": "electronics",
+    "sub": "audio",
+    "title": "Test Wireless Earbuds",
+    "image": "https://via.placeholder.com/300",
+    "price": 1999,
+    "mrp": 3999,
+    "rating": 4.3,
+    "ratings_count": 540,
+    "platform": "amazon",
+    "url": "https://amzn.to/xxx"
+  },
 ]
