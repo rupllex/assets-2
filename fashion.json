@@ -57,7 +57,7 @@
     "videos": [
       { "url": "https://www.youtube.com/shorts/KiaqamDbp2g", "label": "Review" }
     ]
-  }
+  },
   {
   "id": 101,
   "cat": "fashion",
@@ -71,5 +71,5 @@
   "ratings_count": 120,
   "platform": "amazon",
   "url": "https://amzn.to/xxx"
-},
+}
 ]
