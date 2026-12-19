@@ -266,8 +266,8 @@
         "label": "Review"
       }
     ]
-  }
-    {
+  },
+  {
     "id": 201,
     "cat": "electronics",
     "sub": "audio",
@@ -279,5 +279,5 @@
     "ratings_count": 540,
     "platform": "amazon",
     "url": "https://amzn.to/xxx"
-  },
+  }
 ]
