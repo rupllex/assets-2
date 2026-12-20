@@ -12,5 +12,19 @@
   "ratings_count": 120,
   "platform": "amazon",
   "url": "https://amzn.to/xxx"
+},
+{
+  "id": 102,
+  "cat": "fashion",
+  "subcat": "women",
+  "sub": "sarees",
+  "title": "Women Silk Saree",
+  "image": "https://via.placeholder.com/300",
+  "price": 1499,
+  "mrp": 2999,
+  "rating": 4.4,
+  "ratings_count": 320,
+  "platform": "amazon",
+  "url": "https://amzn.to/xxx"
 }
 ]
