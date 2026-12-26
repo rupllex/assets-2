@@ -3,32 +3,44 @@
     {
       "id": 1,
       "cat": "electronics",
+      "sub_category": "laptops",
+      "micro_category": "gaming laptops",
       "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
-      "price": 4499,
+      "price": 1349,
       "mrp": 7999,
-      "offer": "44% off",
+      "offer": "83% off",
       "image": "https://via.placeholder.com/300",
-      "keywords": "aeron q2 headphones wireless bluetooth noise cancelling"
+      "platform": "Amazon",
+      "main_store": "Amazon",
+      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
     },
     {
       "id": 2,
-      "cat": "fashion",
-      "title": "Nike Air Max Running Shoes",
-      "price": 5999,
-      "mrp": 8999,
-      "offer": "33% off",
+      "cat": "electronics",
+      "sub_category": "laptops",
+      "micro_category": "gaming laptops",
+      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
+      "price": 1349,
+      "mrp": 7999,
+      "offer": "83% off",
       "image": "https://via.placeholder.com/300",
-      "keywords": "nike air max running shoes sports sneakers"
+      "platform": "Amazon",
+      "main_store": "Amazon",
+      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
     },
     {
       "id": 3,
-      "cat": "mobiles",
-      "title": "Samsung Galaxy S24",
-      "price": 64999,
-      "mrp": 79999,
-      "offer": "19% off",
+      "cat": "electronics",
+      "sub_category": "laptops",
+      "micro_category": "gaming laptops",
+      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
+      "price": 1349,
+      "mrp": 7999,
+      "offer": "83% off",
       "image": "https://via.placeholder.com/300",
-      "keywords": "samsung galaxy s24 mobile smartphone android"
+      "platform": "Amazon",
+      "main_store": "Amazon",
+      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
     }
   ]
 }
