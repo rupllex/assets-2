@@ -1,46 +1,25 @@
 {
   "products": [
-    {
-      "id": 1,
-      "cat": "electronics",
-      "sub_category": "laptops",
-      "micro_category": "gaming laptops",
-      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
-      "price": 1349,
-      "mrp": 7999,
-      "offer": "83% off",
-      "image": "https://via.placeholder.com/300",
-      "platform": "Amazon",
-      "main_store": "Amazon",
-      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
-    },
-    {
-      "id": 2,
-      "cat": "electronics",
-      "sub_category": "laptops",
-      "micro_category": "gaming laptops",
-      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
-      "price": 1349,
-      "mrp": 7999,
-      "offer": "83% off",
-      "image": "https://via.placeholder.com/300",
-      "platform": "Amazon",
-      "main_store": "Amazon",
-      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
-    },
-    {
-      "id": 3,
-      "cat": "electronics",
-      "sub_category": "laptops",
-      "micro_category": "gaming laptops",
-      "title": "Aeron Q2 Wireless Noise-Cancelling Headphones",
-      "price": 1349,
-      "mrp": 7999,
-      "offer": "83% off",
-      "image": "https://via.placeholder.com/300",
-      "platform": "Amazon",
-      "main_store": "Amazon",
-      "keywords": "aeron q2 headphones, wireless headphones, bluetooth headphones, noise cancelling headphones"
-    }
+    {"id":1,"cat":"electronics","title":"Amazon","price":499,"mrp":999,"image":"","platform":"Amazon"},
+    {"id":2,"cat":"electronics","title":"Flipkart","price":499,"mrp":999,"image":"","platform":"Flipkart"},
+    {"id":3,"cat":"electronics","title":"Meesho","price":499,"mrp":999,"image":"","platform":"Meesho"},
+    {"id":4,"cat":"electronics","title":"Myntra","price":499,"mrp":999,"image":"","platform":"Myntra"},
+    {"id":5,"cat":"electronics","title":"JioMart","price":499,"mrp":999,"image":"","platform":"JioMart"},
+    {"id":6,"cat":"electronics","title":"Ajio","price":499,"mrp":999,"image":"","platform":"Ajio"},
+    {"id":7,"cat":"electronics","title":"Blinkit","price":499,"mrp":999,"image":"","platform":"Blinkit"},
+    {"id":8,"cat":"electronics","title":"Nykaa","price":499,"mrp":999,"image":"","platform":"Nykaa"},
+    {"id":9,"cat":"electronics","title":"Tata CLiQ","price":499,"mrp":999,"image":"","platform":"Tata CLiQ"},
+    {"id":10,"cat":"electronics","title":"FirstCry","price":499,"mrp":999,"image":"","platform":"FirstCry"},
+    {"id":11,"cat":"electronics","title":"Zepto","price":499,"mrp":999,"image":"","platform":"Zepto"},
+    {"id":12,"cat":"electronics","title":"BigBasket","price":499,"mrp":999,"image":"","platform":"BigBasket"},
+    {"id":13,"cat":"electronics","title":"Swiggy Instamart","price":499,"mrp":999,"image":"","platform":"Swiggy Instamart"},
+    {"id":14,"cat":"electronics","title":"Croma","price":499,"mrp":999,"image":"","platform":"Croma"},
+    {"id":15,"cat":"electronics","title":"Reliance Digital","price":499,"mrp":999,"image":"","platform":"Reliance Digital"},
+    {"id":16,"cat":"electronics","title":"Snapdeal","price":499,"mrp":999,"image":"","platform":"Snapdeal"},
+    {"id":17,"cat":"electronics","title":"Pepperfry","price":499,"mrp":999,"image":"","platform":"Pepperfry"},
+    {"id":18,"cat":"electronics","title":"HealthKart","price":499,"mrp":999,"image":"","platform":"HealthKart"},
+    {"id":19,"cat":"electronics","title":"Tira Beauty","price":499,"mrp":999,"image":"","platform":"Tira Beauty"},
+    {"id":20,"cat":"electronics","title":"Tata Neu","price":499,"mrp":999,"image":"","platform":"Tata Neu"},
+    {"id":21,"cat":"electronics","title":"Netmeds","price":499,"mrp":999,"image":"","platform":"Netmeds"}
   ]
 }
